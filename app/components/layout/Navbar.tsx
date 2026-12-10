@@ -42,8 +42,8 @@ export default function Navbar() {
           <img
             src={
               transparent
-                ? "/logo-horizontal-white.svg"
-                : "/logo-horizontal.svg"
+                ? "/brand/logo-horizontal-white.svg"
+                : "/brand/logo-horizontal.svg"
             }
             alt="Kishore Car Travels"
             width={220}
@@ -107,7 +107,7 @@ export default function Navbar() {
               <SheetHeader className="text-left">
                 <SheetTitle>
                   <img
-                    src="/logo-horizontal.svg"
+                    src="/brand/logo-horizontal.svg"
                     alt="Kishore Car Travels"
                     width={200}
                     height={44}

@@ -50,7 +50,7 @@ export default function Footer() {
         <div className="lg:col-span-2">
           <Link to="/" aria-label="Kishore Car Travels — home">
             <img
-              src="/logo-full-white.svg"
+              src="/brand/logo-full-white.svg"
               alt="Kishore Car Travels"
               width={260}
               height={90}
