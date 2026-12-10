@@ -1,0 +1,5 @@
+# TODO: confirm domain with client — kishorecartravels.in is a placeholder.
+User-agent: *
+Allow: /
+
+Sitemap: https://kishorecartravels.in/sitemap.xml

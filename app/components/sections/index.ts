@@ -1,0 +1,12 @@
+export { CtaBanner } from "./CtaBanner";
+export { FaqSection } from "./FaqSection";
+export { FleetSection } from "./FleetSection";
+export { Hero } from "./Hero";
+export { HowItWorks } from "./HowItWorks";
+export { PackagesSection } from "./PackagesSection";
+export { QuickEnquiry } from "./QuickEnquiry";
+export { RoutesSection } from "./RoutesSection";
+export { ServicesGrid } from "./ServicesGrid";
+export { Stats } from "./Stats";
+export { Testimonials } from "./Testimonials";
+export { WhyUs } from "./WhyUs";

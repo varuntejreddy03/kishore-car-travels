@@ -1,0 +1,21 @@
+KISHORE CAR TRAVELS - LOGO KIT
+Brand colors: Blue #0D3B95  |  Orange #FD5403
+
+WHERE TO USE
+logo-horizontal.svg        -> Website header / navbar (light background)
+logo-horizontal-white.svg  -> Header on dark/blue or over hero image
+logo-full.svg              -> About section, invoices, visiting cards (light bg)
+logo-full-white.svg        -> Footer on blue (transparent bg)
+logo-full-on-blue.png      -> Ready image with blue background
+logo-icon.svg / -white     -> Emblem only (loaders, watermark, small spots)
+social-profile.png         -> Instagram / WhatsApp / Facebook DP (1080x1080)
+og-image.png               -> Link preview when the site is shared (1200x630)
+favicon.ico, favicon.svg, favicon-16/32.png, apple-touch-icon.png,
+android-chrome-192/512.png -> Browser tab + phone home-screen icons
+
+PASTE INSIDE <head> (files in /public root):
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0D3B95">
+<meta property="og:image" content="/og-image.png">
