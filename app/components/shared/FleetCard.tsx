@@ -23,6 +23,7 @@ export function FleetCard({ vehicle }: { vehicle: Vehicle }) {
           width={800}
           height={600}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover"
         />
         {vehicle.ac ? (

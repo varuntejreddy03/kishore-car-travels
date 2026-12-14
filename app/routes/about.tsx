@@ -1,10 +1,10 @@
 import { HeartHandshake, MapPin, ShieldCheck, Sparkles } from "lucide-react";
 import { CtaBanner, WhyUs } from "../components/sections";
 import { CTAButtons } from "../components/shared";
-import { JsonLd, localBusinessJsonLd, makeMeta, PageHeader } from "./seo";
+import { JsonLd, localBusinessJsonLd, makeMeta, PageHeader, breadcrumbJsonLd } from "./seo";
 
 export const meta = makeMeta({
-  title: "About Us",
+  title: "About Us – Local Taxi Service in Khammam",
   description:
     "Kishore Car Travels is a local, family-run taxi service in Khammam, Telangana — drivers who know every route, clean AC cars for local, outstation, airport and temple trips.",
   path: "/about",
@@ -36,8 +36,18 @@ const VALUES = [
 export default function About() {
   return (
     <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          ...breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "About", path: "/about" },
+          ]),
+        }}
+      />
       <JsonLd data={localBusinessJsonLd()} />
       <PageHeader
+        breadcrumb={[{ name: "Home", path: "/" }, { name: "About", path: "/about" }]}
         eyebrow="About us"
         title="A Khammam family business, built on good drives"
         sub="Kishore Car Travels started with one car, one driver and a simple idea: people in Khammam should be able to hire a clean car without any fuss."

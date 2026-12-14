@@ -13,6 +13,7 @@ export default function CancellationPolicy() {
   return (
     <main>
       <PageHeader
+        breadcrumb={[{ name: "Home", path: "/" }, { name: "Cancellation Policy", path: "/cancellation-policy" }]}
         eyebrow="Legal"
         title="Cancellation Policy"
         sub="Last updated: December 2026. Plans change — this page explains how to cancel a booking with Kishore Car Travels and how the advance is handled."

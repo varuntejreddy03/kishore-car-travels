@@ -1,162 +1,194 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://kishorecartravels.in/</loc>
+    <loc>https://kishore-car-travels.vercel.app/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/services</loc>
+    <loc>https://kishore-car-travels.vercel.app/services</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/fleet</loc>
+    <loc>https://kishore-car-travels.vercel.app/fleet</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/routes</loc>
+    <loc>https://kishore-car-travels.vercel.app/routes</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/packages</loc>
+    <loc>https://kishore-car-travels.vercel.app/packages</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/about</loc>
+    <loc>https://kishore-car-travels.vercel.app/about</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/contact</loc>
+    <loc>https://kishore-car-travels.vercel.app/contact</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/privacy-policy</loc>
+    <loc>https://kishore-car-travels.vercel.app/privacy-policy</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kishore-car-travels.vercel.app/terms</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kishore-car-travels.vercel.app/cancellation-policy</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kishore-car-travels.vercel.app/services/local-taxi-khammam</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/terms</loc>
+    <loc>https://kishore-car-travels.vercel.app/services/outstation-trips</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/cancellation-policy</loc>
+    <loc>https://kishore-car-travels.vercel.app/services/airport-pickup-drop</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/services/local-taxi-khammam</loc>
+    <loc>https://kishore-car-travels.vercel.app/services/temple-pilgrimage-trips</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/services/outstation-trips</loc>
+    <loc>https://kishore-car-travels.vercel.app/services/wedding-function-cars</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/services/airport-pickup-drop</loc>
+    <loc>https://kishore-car-travels.vercel.app/services/corporate-employee-travel</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/services/temple-pilgrimage-trips</loc>
+    <loc>https://kishore-car-travels.vercel.app/services/tempo-traveller-groups</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/services/wedding-function-cars</loc>
+    <loc>https://kishore-car-travels.vercel.app/services/driver-hourly-rental</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/services/corporate-employee-travel</loc>
+    <loc>https://kishore-car-travels.vercel.app/routes/khammam-to-hyderabad</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/services/tempo-traveller-groups</loc>
+    <loc>https://kishore-car-travels.vercel.app/routes/khammam-to-hyderabad-airport</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/services/driver-hourly-rental</loc>
+    <loc>https://kishore-car-travels.vercel.app/routes/khammam-to-vijayawada</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/routes/khammam-to-hyderabad</loc>
+    <loc>https://kishore-car-travels.vercel.app/routes/khammam-to-bhadrachalam</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/routes/khammam-to-hyderabad-airport</loc>
+    <loc>https://kishore-car-travels.vercel.app/routes/khammam-to-warangal</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/routes/khammam-to-vijayawada</loc>
+    <loc>https://kishore-car-travels.vercel.app/routes/khammam-to-suryapet</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/routes/khammam-to-bhadrachalam</loc>
+    <loc>https://kishore-car-travels.vercel.app/routes/khammam-to-kothagudem</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/routes/khammam-to-warangal</loc>
+    <loc>https://kishore-car-travels.vercel.app/packages/bhadrachalam-sri-rama-temple</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/routes/khammam-to-suryapet</loc>
+    <loc>https://kishore-car-travels.vercel.app/packages/papikondalu</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/routes/khammam-to-kothagudem</loc>
+    <loc>https://kishore-car-travels.vercel.app/packages/kinnerasani</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/packages/bhadrachalam-sri-rama-temple</loc>
+    <loc>https://kishore-car-travels.vercel.app/packages/vijayawada-kanaka-durga</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/packages/papikondalu</loc>
+    <loc>https://kishore-car-travels.vercel.app/packages/tirupati</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/packages/kinnerasani</loc>
+    <loc>https://kishore-car-travels.vercel.app/packages/srisailam</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorecartravels.in/packages/vijayawada-kanaka-durga</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://kishorecartravels.in/packages/tirupati</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://kishorecartravels.in/packages/srisailam</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://kishorecartravels.in/packages/yadagirigutta</loc>
+    <loc>https://kishore-car-travels.vercel.app/packages/yadagirigutta</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

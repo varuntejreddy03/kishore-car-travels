@@ -1,10 +1,10 @@
 import { CtaBanner } from "../components/sections";
 import { RouteCard, SectionHeading } from "../components/shared";
 import { routes } from "../data/routes";
-import { makeMeta, PageHeader } from "./seo";
+import { makeMeta, PageHeader, breadcrumbJsonLd, JsonLd } from "./seo";
 
 export const meta = makeMeta({
-  title: "Popular Routes from Khammam",
+  title: "Cab Routes from Khammam – Hyderabad, Vijayawada, Bhadrachalam",
   description:
     "Popular cab routes from Khammam: Khammam to Hyderabad cab, Khammam to Hyderabad airport cab, Khammam to Vijayawada car rental, Khammam to Bhadrachalam taxi, Warangal, Suryapet and Kothagudem — with distance and travel time for each route.",
   path: "/routes",
@@ -13,7 +13,17 @@ export const meta = makeMeta({
 export default function RoutesIndex() {
   return (
     <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          ...breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Routes", path: "/routes" },
+          ]),
+        }}
+      />
       <PageHeader
+        breadcrumb={[{ name: "Home", path: "/" }, { name: "Routes", path: "/routes" }]}
         eyebrow="Where we go"
         title="Popular Routes from Khammam"
         sub="The routes Khammam families book most — one-way drops and round trips, with the distance and approximate travel time for each. Call or WhatsApp to book your trip."

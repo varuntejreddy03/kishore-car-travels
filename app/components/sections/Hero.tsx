@@ -24,6 +24,7 @@ export function Hero() {
             width={1920}
             height={1080}
             fetchPriority="high"
+            decoding="async"
             className="h-full w-full object-cover"
           />
         ) : null}

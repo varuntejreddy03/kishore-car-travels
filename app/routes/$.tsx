@@ -10,6 +10,7 @@ export const meta = makeMeta({
   description:
     "The page you are looking for does not exist on Kishore Car Travels. Head back home or call us — we are available 24/7 for car bookings in Khammam.",
   path: "/404",
+  noindex: true,
 });
 
 export default function NotFound() {

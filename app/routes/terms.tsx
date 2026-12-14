@@ -13,6 +13,7 @@ export default function Terms() {
   return (
     <main>
       <PageHeader
+        breadcrumb={[{ name: "Home", path: "/" }, { name: "Terms of Service", path: "/terms" }]}
         eyebrow="Legal"
         title="Terms of Service"
         sub="Last updated: December 2026. These terms apply when you book a car with Kishore Car Travels, whether by phone, WhatsApp or the enquiry form on this website."

@@ -36,9 +36,17 @@ export const meta: MetaFunction = () => [
     content:
       "Trusted car travels from Khammam — local taxi, outstation trips, airport pickup & drop and temple tours. Safe rides. Comfortable cars. Anytime.",
   },
-  { property: "og:image", content: "/og-image.png" },
+  { property: "og:site_name", content: "Kishore Car Travels" },
+  { property: "og:locale", content: "en_IN" },
+  {
+    property: "og:image",
+    content: "https://kishore-car-travels.vercel.app/og-image.png",
+  },
   { name: "twitter:card", content: "summary_large_image" },
-  { name: "twitter:image", content: "/og-image.png" },
+  {
+    name: "twitter:image",
+    content: "https://kishore-car-travels.vercel.app/og-image.png",
+  },
 ];
 
 export const links: LinksFunction = () => [
@@ -57,7 +65,7 @@ export const links: LinksFunction = () => [
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />

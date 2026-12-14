@@ -3,10 +3,17 @@ import { QuickEnquiry } from "../components/sections";
 import { CTAButtons } from "../components/shared";
 import { site } from "../data/site";
 import { buildWhatsAppLink, callLink } from "../lib/whatsapp";
-import { JsonLd, localBusinessJsonLd, makeMeta, PageHeader } from "./seo";
+import {
+  breadcrumbJsonLd,
+  JsonLd,
+  localBusinessJsonLd,
+  makeMeta,
+  PageHeader,
+  SITE_URL,
+} from "./seo";
 
 export const meta = makeMeta({
-  title: "Contact Us",
+  title: "Book a Taxi in Khammam – Call or WhatsApp",
   description:
     "Contact Kishore Car Travels in Khammam — call or WhatsApp for a car booking or custom trip plan. Office at Mamillagudem, Khammam, Telangana. Available 24/7.",
   path: "/contact",
@@ -18,10 +25,14 @@ export default function Contact() {
     "@context": "https://schema.org",
     "@graph": [
       localBusinessJsonLd(),
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Contact", path: "/contact" },
+      ]),
       {
         "@type": "ContactPage",
         name: "Contact Kishore Car Travels",
-        url: "https://kishorecartravels.in/contact",
+        url: `${SITE_URL}/contact`,
         about: localBusinessJsonLd(),
       },
     ],
@@ -31,6 +42,7 @@ export default function Contact() {
     <main>
       <JsonLd data={jsonLd} />
       <PageHeader
+        breadcrumb={[{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }]}
         eyebrow="Get in touch"
         title="Contact Us"
         sub="Call, WhatsApp or send the enquiry form below — we usually reply within minutes, day or night. For the fastest booking, WhatsApp us your pickup, drop and date."

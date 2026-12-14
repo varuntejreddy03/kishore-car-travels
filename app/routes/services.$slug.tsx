@@ -4,14 +4,17 @@ import { Link, useLoaderData } from "react-router";
 import { CtaBanner } from "../components/sections";
 import { CTAButtons, FleetCard, SectionHeading } from "../components/shared";
 import { vehicles } from "../data/fleet";
-import { getService } from "../data/services";
+import { getService, services } from "../data/services";
+import { routes } from "../data/routes";
 import {
+  breadcrumbJsonLd,
   BRAND_SUFFIX,
   faqJsonLd,
   FaqAccordion,
   JsonLd,
   metaDescriptors,
-  SITE_URL,
+  RelatedLinks,
+  serviceJsonLd,
 } from "./seo";
 
 /** Which vehicles suit each service (by slug); falls back to all 4. */
@@ -42,8 +45,19 @@ export const meta: MetaFunction<typeof loader> = ({ loaderData }) => {
   if (!service) {
     return [{ title: `Service Not Found | ${BRAND_SUFFIX}` }];
   }
+  const seoTitles: Record<string, string> = {
+    "outstation-trips": "Outstation Cab Trips from Khammam",
+    "airport-pickup-drop": "Khammam to Hyderabad Airport Cab – Pickup & Drop",
+    "temple-pilgrimage-trips": "Temple Tour Cars from Khammam",
+    "wedding-function-cars": "Wedding Car Hire in Khammam",
+    "corporate-employee-travel": "Corporate & Employee Travel in Khammam",
+    "tempo-traveller-groups": "Tempo Traveller Hire in Khammam for Groups",
+    "driver-hourly-rental": "Hourly Car Rental with Driver in Khammam",
+  };
   return metaDescriptors({
-    title: service.title,
+    title: seoTitles[service.slug] ?? service.title,
+    image: service.image,
+    imageAlt: service.imageAlt,
     description: `${service.short} Book ${service.title.toLowerCase()} with Kishore Car Travels — taxi service Khammam with clean AC cars, experienced local drivers and bookings confirmed on WhatsApp before the trip.`,
     path: `/services/${service.slug}`,
   });
@@ -64,23 +78,17 @@ export default function ServiceDetail() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Service",
+      serviceJsonLd({
         name: service.title,
         description: service.description,
-        provider: {
-          "@type": "LocalBusiness",
-          name: "Kishore Car Travels",
-          url: SITE_URL,
-        },
-        areaServed: "Khammam, Telangana",
+        path: `/services/${service.slug}`,
         image: service.image,
-        offers: {
-          "@type": "Offer",
-          availability: "https://schema.org/InStock",
-          url: `${SITE_URL}/services/${service.slug}`,
-        },
-      },
+      }),
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Services", path: "/services" },
+        { name: service.title, path: `/services/${service.slug}` },
+      ]),
       faqJsonLd(service.faqs),
     ],
   };
@@ -97,7 +105,8 @@ export default function ServiceDetail() {
             alt={service.imageAlt}
             width={1200}
             height={600}
-            loading="lazy"
+            fetchPriority="high"
+            decoding="async"
             className="h-full w-full object-cover opacity-30"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-brand-deep/70 via-brand/60 to-brand-deep/90" />
@@ -155,6 +164,7 @@ export default function ServiceDetail() {
                 width={800}
                 height={600}
                 loading="lazy"
+                decoding="async"
                 className="h-full w-full rounded-2xl object-cover shadow-sm"
               />
             </div>
@@ -197,6 +207,27 @@ export default function ServiceDetail() {
         </section>
 
         <FaqAccordion faqs={service.faqs} />
+
+        <RelatedLinks
+          heading="More ways to travel from Khammam"
+          links={[
+            ...services
+              .filter((s) => s.slug !== service.slug)
+              .slice(0, 3)
+              .map((s) => ({
+                to: `/services/${s.slug}`,
+                label: s.title,
+                note: s.short,
+              })),
+            ...routes.slice(0, 3).map((r) => ({
+              to: `/routes/${r.slug}`,
+              label: `${r.from} to ${r.to} cab`,
+              note: r.distanceKm
+                ? `${r.distanceKm} km${r.timeHrs ? `, about ${r.timeHrs}` : ""} — one-way and round trips.`
+                : "One-way and round trips from Khammam.",
+            })),
+          ]}
+        />
 
         {/* Enquire CTA */}
         <section className="pb-16 sm:pb-20">

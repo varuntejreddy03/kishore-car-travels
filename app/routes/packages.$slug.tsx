@@ -3,14 +3,16 @@ import type { LoaderFunctionArgs, MetaFunction } from "react-router";
 import { Link, useLoaderData } from "react-router";
 import { CtaBanner } from "../components/sections";
 import { CTAButtons } from "../components/shared";
-import { getPackage } from "../data/packages";
+import { getPackage, packages } from "../data/packages";
+import { routes } from "../data/routes";
 import { buildWhatsAppLink } from "../lib/whatsapp";
 import { Button } from "../components/ui/button";
 import {
+  breadcrumbJsonLd,
   BRAND_SUFFIX,
   JsonLd,
   metaDescriptors,
-  SITE_URL,
+  RelatedLinks,
 } from "./seo";
 
 export function loader({ params }: LoaderFunctionArgs) {
@@ -27,7 +29,9 @@ export const meta: MetaFunction<typeof loader> = ({ loaderData }) => {
   }
   const { pkg } = loaderData;
   return metaDescriptors({
-    title: pkg.title,
+    title: `${pkg.title} Package from Khammam`,
+    image: pkg.image,
+    imageAlt: pkg.imageAlt,
     description: `${pkg.title} — ${pkg.duration} tour package from Khammam with Kishore Car Travels. ${pkg.highlights[0] ?? ""} Clean AC car, experienced driver and doorstep pickup. Call or WhatsApp to book this trip.`,
     path: `/packages/${pkg.slug}`,
   });
@@ -52,16 +56,23 @@ export default function PackageDetail() {
         description: step.detail,
       })),
     },
-    provider: {
-      "@type": "LocalBusiness",
-      name: "Kishore Car Travels",
-      url: SITE_URL,
-    },
+    provider: { "@id": "https://kishore-car-travels.vercel.app/#business" },
+  };
+  const jsonLdGraph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      jsonLd,
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Packages", path: "/packages" },
+        { name: pkg.title, path: `/packages/${pkg.slug}` },
+      ]),
+    ],
   };
 
   return (
     <main>
-      <JsonLd data={jsonLd} />
+      <JsonLd data={jsonLdGraph} />
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-brand-deep">
@@ -71,7 +82,8 @@ export default function PackageDetail() {
             alt={pkg.imageAlt}
             width={1200}
             height={600}
-            loading="lazy"
+            fetchPriority="high"
+            decoding="async"
             className="h-full w-full object-cover opacity-40"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-brand-deep/70 via-brand/60 to-brand-deep/90" />
@@ -210,6 +222,25 @@ export default function PackageDetail() {
             </div>
           </div>
         </section>
+
+        <RelatedLinks
+          heading="More tour packages and routes from Khammam"
+          links={[
+            ...packages
+              .filter((p) => p.slug !== pkg.slug)
+              .slice(0, 3)
+              .map((p) => ({
+                to: `/packages/${p.slug}`,
+                label: `${p.title} package from Khammam`,
+                note: p.duration,
+              })),
+            ...routes.slice(0, 3).map((r) => ({
+              to: `/routes/${r.slug}`,
+              label: `${r.from} to ${r.to} cab`,
+              note: r.distanceKm ? `${r.distanceKm} km from Khammam.` : undefined,
+            })),
+          ]}
+        />
 
         {/* Enquire CTA */}
         <section className="pb-16 sm:pb-20">

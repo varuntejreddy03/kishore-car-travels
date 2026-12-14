@@ -1,4 +1,5 @@
-import { Check, Clock, MessageCircle } from "lucide-react";
+import { ArrowRight, Check, Clock, MessageCircle } from "lucide-react";
+import { Link } from "react-router";
 import type { TripPackage } from "../../data/packages";
 import { buildWhatsAppLink } from "../../lib/whatsapp";
 import { Button } from "../ui/button";
@@ -22,6 +23,7 @@ export function PackageCard({ pkg }: { pkg: TripPackage }) {
           width={800}
           height={500}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
         />
         <span className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-brand-deep/90 px-3 py-1 text-xs font-semibold text-white">
@@ -32,7 +34,12 @@ export function PackageCard({ pkg }: { pkg: TripPackage }) {
 
       <CardHeader className="pb-2">
         <CardTitle className="font-display text-xl leading-snug text-brand">
-          {pkg.title}
+          <Link
+            to={`/packages/${pkg.slug}`}
+            className="hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            {pkg.title} package from Khammam
+          </Link>
         </CardTitle>
       </CardHeader>
 
@@ -53,7 +60,14 @@ export function PackageCard({ pkg }: { pkg: TripPackage }) {
         </ul>
       </CardContent>
 
-      <CardFooter>
+      <CardFooter className="flex-col items-stretch gap-3">
+        <Link
+          to={`/packages/${pkg.slug}`}
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent transition-colors hover:text-accent-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+        >
+          View {pkg.title} itinerary and inclusions
+          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+        </Link>
         <Button asChild variant="orange" className="w-full">
           <a
             href={buildWhatsAppLink(message)}

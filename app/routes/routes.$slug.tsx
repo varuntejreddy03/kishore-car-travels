@@ -3,16 +3,19 @@ import type { LoaderFunctionArgs, MetaFunction } from "react-router";
 import { Link, useLoaderData } from "react-router";
 import { CtaBanner } from "../components/sections";
 import { CTAButtons } from "../components/shared";
-import { getRoute } from "../data/routes";
+import { getRoute, routes } from "../data/routes";
+import { packages } from "../data/packages";
 import { buildWhatsAppLink } from "../lib/whatsapp";
 import { Button } from "../components/ui/button";
 import {
+  breadcrumbJsonLd,
   BRAND_SUFFIX,
   faqJsonLd,
   FaqAccordion,
   JsonLd,
   metaDescriptors,
-  SITE_URL,
+  RelatedLinks,
+  serviceJsonLd,
 } from "./seo";
 
 export function loader({ params }: LoaderFunctionArgs) {
@@ -34,6 +37,8 @@ export const meta: MetaFunction<typeof loader> = ({ loaderData }) => {
     title: `${route.from} to ${route.to} Cab`,
     description: `${route.title} cab with Kishore Car Travels — taxi service Khammam${distance ? `, ${distance}` : ""}${time}. Vehicles for every group size, stops on the way and on-time pickup. Call or WhatsApp to book this trip.`,
     path: `/routes/${route.slug}`,
+    image: route.image,
+    imageAlt: route.imageAlt,
   });
 };
 
@@ -57,12 +62,19 @@ export default function RouteDetail() {
             description: stop.note,
           })),
         },
-        provider: {
-          "@type": "LocalBusiness",
-          name: "Kishore Car Travels",
-          url: SITE_URL,
-        },
+        provider: { "@id": "https://kishore-car-travels.vercel.app/#business" },
       },
+      serviceJsonLd({
+        name: `${route.from} to ${route.to} cab`,
+        description: `${route.title} cab from Khammam with Kishore Car Travels — one-way drops and round trips with clean AC cars and experienced drivers.`,
+        path: `/routes/${route.slug}`,
+        image: route.image,
+      }),
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Routes", path: "/routes" },
+        { name: route.title, path: `/routes/${route.slug}` },
+      ]),
       faqJsonLd(route.faqs),
     ],
   };
@@ -79,7 +91,8 @@ export default function RouteDetail() {
             alt={route.imageAlt}
             width={1200}
             height={600}
-            loading="lazy"
+            fetchPriority="high"
+            decoding="async"
             className="h-full w-full object-cover opacity-30"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-brand-deep/70 via-brand/60 to-brand-deep/90" />
@@ -244,6 +257,27 @@ export default function RouteDetail() {
         </section>
 
         <FaqAccordion faqs={route.faqs} />
+
+        <RelatedLinks
+          heading="More cab routes and trips from Khammam"
+          links={[
+            ...routes
+              .filter((r) => r.slug !== route.slug)
+              .slice(0, 3)
+              .map((r) => ({
+                to: `/routes/${r.slug}`,
+                label: `${r.from} to ${r.to} cab`,
+                note: r.distanceKm
+                  ? `${r.distanceKm} km${r.timeHrs ? `, about ${r.timeHrs}` : ""}.`
+                  : "One-way and round trips.",
+              })),
+            ...packages.slice(0, 3).map((pkg) => ({
+              to: `/packages/${pkg.slug}`,
+              label: `${pkg.title} package from Khammam`,
+              note: pkg.duration,
+            })),
+          ]}
+        />
 
         <section className="pb-16 sm:pb-20">
           <div className="rounded-3xl bg-brand px-6 py-10 text-center shadow-lg sm:px-12">

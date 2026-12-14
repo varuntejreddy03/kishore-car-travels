@@ -1,10 +1,10 @@
 import { CtaBanner } from "../components/sections";
 import { PackageCard, SectionHeading } from "../components/shared";
 import { packages } from "../data/packages";
-import { makeMeta, PageHeader } from "./seo";
+import { makeMeta, PageHeader, breadcrumbJsonLd, JsonLd } from "./seo";
 
 export const meta = makeMeta({
-  title: "Tour Packages from Khammam",
+  title: "Temple Tour Packages from Khammam",
   description:
     "Temple & tour packages from Khammam: Bhadrachalam Sri Rama Temple, Papikondalu, Kinnerasani, Vijayawada Kanaka Durga, Tirupati, Srisailam and Yadagirigutta — with itinerary and inclusions. Enquire on WhatsApp to book.",
   path: "/packages",
@@ -13,7 +13,17 @@ export const meta = makeMeta({
 export default function PackagesIndex() {
   return (
     <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          ...breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Packages", path: "/packages" },
+          ]),
+        }}
+      />
       <PageHeader
+        breadcrumb={[{ name: "Home", path: "/" }, { name: "Packages", path: "/packages" }]}
         eyebrow="Temple & tour packages"
         title="Tour Packages from Khammam"
         sub="Ready-made trips for families — temple darshan, river boat rides and hill getaways. Every package includes a clean AC car, an experienced driver and doorstep pickup in Khammam."

@@ -13,6 +13,7 @@ export default function PrivacyPolicy() {
   return (
     <main>
       <PageHeader
+        breadcrumb={[{ name: "Home", path: "/" }, { name: "Privacy Policy", path: "/privacy-policy" }]}
         eyebrow="Legal"
         title="Privacy Policy"
         sub="Last updated: December 2026. This page explains what information we collect when you contact Kishore Car Travels, and how we use it."

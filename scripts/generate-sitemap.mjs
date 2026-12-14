@@ -2,8 +2,8 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// TODO: confirm domain with client — kishorecartravels.in is a placeholder.
-const SITE_URL = "https://kishorecartravels.in";
+// Canonical live domain. Switch when the custom domain is connected.
+const SITE_URL = "https://kishore-car-travels.vercel.app";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -20,9 +20,9 @@ const staticRoutes = [
   { loc: "/packages", priority: "0.8" },
   { loc: "/about", priority: "0.8" },
   { loc: "/contact", priority: "0.8" },
-  { loc: "/privacy-policy", priority: "0.7" },
-  { loc: "/terms", priority: "0.7" },
-  { loc: "/cancellation-policy", priority: "0.7" },
+  { loc: "/privacy-policy", priority: "0.3" },
+  { loc: "/terms", priority: "0.3" },
+  { loc: "/cancellation-policy", priority: "0.3" },
 ];
 
 const detailRoutes = [
@@ -40,10 +40,12 @@ const detailRoutes = [
   })),
 ];
 
+const lastmod = new Date().toISOString().slice(0, 10);
+
 const urls = [...staticRoutes, ...detailRoutes]
   .map(
     ({ loc, priority }) =>
-      `  <url>\n    <loc>${SITE_URL}${loc}</loc>\n    <changefreq>weekly</changefreq>\n    <priority>${priority}</priority>\n  </url>`,
+      `  <url>\n    <loc>${SITE_URL}${loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${priority}</priority>\n  </url>`,
   )
   .join("\n");
 
