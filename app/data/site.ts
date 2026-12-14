@@ -25,14 +25,6 @@ export const navLinks = [
   { to: "/contact", label: "Contact" },
 ] as const;
 
-// TODO: verify with client — stats are placeholders.
-export const stats = [
-  { value: 5000, suffix: "+", label: "Happy Customers" },
-  { value: 12000, suffix: "+", label: "Trips Completed" },
-  { value: 8, suffix: "+", label: "Years of Service" },
-  { value: 50, suffix: "+", label: "Cities Covered" },
-];
-
 // TODO: verify with client — testimonials are placeholders.
 export const testimonials = [
   {

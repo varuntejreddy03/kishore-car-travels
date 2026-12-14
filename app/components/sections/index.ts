@@ -7,6 +7,5 @@ export { PackagesSection } from "./PackagesSection";
 export { QuickEnquiry } from "./QuickEnquiry";
 export { RoutesSection } from "./RoutesSection";
 export { ServicesGrid } from "./ServicesGrid";
-export { Stats } from "./Stats";
 export { Testimonials } from "./Testimonials";
 export { WhyUs } from "./WhyUs";

@@ -8,7 +8,6 @@ import {
   PackagesSection,
   RoutesSection,
   ServicesGrid,
-  Stats,
   Testimonials,
   WhyUs,
 } from "../components/sections";
@@ -44,7 +43,6 @@ export default function Home() {
     <main>
       <JsonLd data={jsonLd} />
       <Hero />
-      <Stats />
       <ServicesGrid />
       <FleetSection />
       <RoutesSection />
