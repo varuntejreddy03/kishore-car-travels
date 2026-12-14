@@ -7,8 +7,6 @@ export type Vehicle = {
   bags: string;
   ac: boolean;
   bestFor: string;
-  perKm?: number;
-  startingPrice?: number;
   features: string[];
 };
 
@@ -22,9 +20,7 @@ export const vehicles: Vehicle[] = [
     seats: "4+1",
     bags: "2 large bags",
     ac: true,
-    bestFor: "Small families, airport drops and budget outstation trips.",
-    // TODO: verify with client — per-km fare is a placeholder.
-    perKm: 11,
+    bestFor: "Small families, airport drops and comfortable outstation trips.",
     features: [
       "Air conditioning",
       "Comfortable boot space",
@@ -42,8 +38,6 @@ export const vehicles: Vehicle[] = [
     bags: "3 large bags",
     ac: true,
     bestFor: "Families of 6, temple trips and luggage-heavy journeys.",
-    // TODO: verify with client — per-km fare is a placeholder.
-    perKm: 14,
     features: [
       "Air conditioning",
       "Extra legroom in all rows",
@@ -61,8 +55,6 @@ export const vehicles: Vehicle[] = [
     bags: "4 large bags",
     ac: true,
     bestFor: "Large families, long outstation trips and premium comfort.",
-    // TODO: verify with client — per-km fare is a placeholder.
-    perKm: 18,
     features: [
       "Air conditioning with rear vents",
       "Captain seats in select cars",

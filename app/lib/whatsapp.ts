@@ -9,5 +9,5 @@ export function callLink(phone: string): string {
 }
 
 export const waLink = buildWhatsAppLink(
-  "Hello Kishore Car Travels, I need a car. Please share the fare details.",
+  "Hello Kishore Car Travels, I need a car. Please share the booking details.",
 );

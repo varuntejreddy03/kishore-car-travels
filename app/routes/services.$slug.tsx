@@ -44,7 +44,7 @@ export const meta: MetaFunction<typeof loader> = ({ loaderData }) => {
   }
   return metaDescriptors({
     title: service.title,
-    description: `${service.short} Book ${service.title.toLowerCase()} with Kishore Car Travels — taxi service Khammam with clean AC cars, experienced local drivers and fares confirmed on WhatsApp before the trip.`,
+    description: `${service.short} Book ${service.title.toLowerCase()} with Kishore Car Travels — taxi service Khammam with clean AC cars, experienced local drivers and bookings confirmed on WhatsApp before the trip.`,
     path: `/services/${service.slug}`,
   });
 };
@@ -59,7 +59,7 @@ export default function ServiceDetail() {
   const Icon = service.icon;
   const fitSlugs = SERVICE_VEHICLES[service.slug] ?? vehicles.map((v) => v.slug);
   const fitVehicles = vehicles.filter((vehicle) => fitSlugs.includes(vehicle.slug));
-  const message = `Hello Kishore Car Travels! I would like to book ${service.title}. Please share the fare details.`;
+  const message = `Hello Kishore Car Travels! I would like to book ${service.title}. Please share the booking details.`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -187,7 +187,7 @@ export default function ServiceDetail() {
           <SectionHeading
             eyebrow="Vehicles that fit"
             title="Cars for this trip"
-            sub="These are the vehicles most people choose for this service. The fare is confirmed on WhatsApp before you travel."
+            sub="These are the vehicles most people choose for this service. Call or WhatsApp to book this trip."
           />
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {fitVehicles.map((vehicle) => (
@@ -206,7 +206,7 @@ export default function ServiceDetail() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-white/85">
               Tell us your date and plan on WhatsApp — we will confirm the car
-              and the full fare in writing.
+              and your booking in writing.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <CTAButtons message={message} size="lg" />

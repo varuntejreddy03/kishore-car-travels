@@ -22,7 +22,7 @@ export default function Services() {
         <SectionHeading
           eyebrow="Services"
           title="Choose how you want to travel"
-          sub="Pick the service that fits your trip — or just tell us your plan on WhatsApp and we'll suggest the cheapest option."
+          sub="Pick the service that fits your trip — or just tell us your plan on WhatsApp and we'll suggest the right option for your trip."
         />
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service) => (

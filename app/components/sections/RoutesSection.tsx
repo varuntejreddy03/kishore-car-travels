@@ -10,7 +10,7 @@ export function RoutesSection() {
         <SectionHeading
           eyebrow="Popular routes"
           title="Popular routes from Khammam"
-          sub="The trips Khammam families take most — distance, travel time and a starting fare at a glance."
+          sub="The trips Khammam families take most — distance and travel time at a glance."
         />
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {routes.map((route) => (

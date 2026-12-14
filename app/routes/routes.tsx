@@ -6,7 +6,7 @@ import { makeMeta, PageHeader } from "./seo";
 export const meta = makeMeta({
   title: "Popular Routes from Khammam",
   description:
-    "Popular cab routes from Khammam: Khammam to Hyderabad cab, Khammam to Hyderabad airport cab, Khammam to Vijayawada car rental, Khammam to Bhadrachalam taxi, Warangal, Suryapet and Kothagudem — with distance, travel time and starting fares.",
+    "Popular cab routes from Khammam: Khammam to Hyderabad cab, Khammam to Hyderabad airport cab, Khammam to Vijayawada car rental, Khammam to Bhadrachalam taxi, Warangal, Suryapet and Kothagudem — with distance and travel time for each route.",
   path: "/routes",
 });
 
@@ -16,13 +16,13 @@ export default function RoutesIndex() {
       <PageHeader
         eyebrow="Where we go"
         title="Popular Routes from Khammam"
-        sub="The routes Khammam families book most — one-way drops and round trips, with the distance, approximate travel time and starting fare for each. Message us on WhatsApp for the exact fare for your date."
+        sub="The routes Khammam families book most — one-way drops and round trips, with the distance and approximate travel time for each. Call or WhatsApp to book your trip."
       />
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16">
         <SectionHeading
           eyebrow="Routes"
           title="Pick your destination"
-          sub="Every route page shows the fare per vehicle, the stops on the way and answers to the questions people ask most."
+          sub="Every route page shows the vehicles available, the stops on the way and answers to the questions people ask most."
         />
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {routes.map((route) => (

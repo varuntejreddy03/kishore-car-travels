@@ -49,7 +49,7 @@ export default function CancellationPolicy() {
             <p className="mt-3">
               Cancellations made well in advance are refunded as per the
               terms confirmed with you at booking time. For same-day
-              cancellations a small charge may apply, because the car and
+              cancellations may be handled differently, because the car and
               driver were already reserved for you and may have turned down
               other work. The exact cancellation terms for your booking —
               including how much of the advance is refundable and by when —

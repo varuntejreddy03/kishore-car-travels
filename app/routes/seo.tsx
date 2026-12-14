@@ -71,7 +71,6 @@ export function localBusinessJsonLd() {
     email: site.email,
     address: site.address,
     openingHours: "Mo-Su 00:00-24:00",
-    priceRange: "₹₹",
     logo: `${SITE_URL}/brand/logo-horizontal.svg`,
     image: OG_IMAGE,
     sameAs: [site.instagram, site.facebook].filter(Boolean),

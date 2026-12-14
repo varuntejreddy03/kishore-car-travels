@@ -9,15 +9,7 @@ import {
   CardTitle,
 } from "../ui/card";
 
-const inr = (n: number) => `\u20B9${n.toLocaleString("en-IN")}`;
-
 export function RouteCard({ route }: { route: RouteItem }) {
-  const definedFares = route.fares
-    .map((fare) => fare.fare)
-    .filter((fare): fare is number => typeof fare === "number")
-    .sort((a, b) => a - b);
-  const startingFare = definedFares[0];
-
   return (
     <Card className="group flex h-full flex-col rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
       <CardHeader className="pb-2">
@@ -42,11 +34,6 @@ export function RouteCard({ route }: { route: RouteItem }) {
             {route.timeHrs ?? "Ask for travel time"}
           </span>
         </p>
-        <p className="mt-auto pt-1 text-lg font-bold text-brand">
-          {startingFare !== undefined
-            ? `Starting ${inr(startingFare)}`
-            : "Get Quote"}
-        </p>
       </CardContent>
 
       <CardFooter>
@@ -54,7 +41,7 @@ export function RouteCard({ route }: { route: RouteItem }) {
           to={`/routes/${route.slug}`}
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent transition-colors hover:text-accent-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
-          View route &amp; fares
+          View route details
           <ArrowRight
             className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
             aria-hidden="true"

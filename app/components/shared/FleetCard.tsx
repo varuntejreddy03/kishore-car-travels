@@ -11,10 +11,8 @@ import {
   CardTitle,
 } from "../ui/card";
 
-const inr = (n: number) => `\u20B9${n.toLocaleString("en-IN")}`;
-
 export function FleetCard({ vehicle }: { vehicle: Vehicle }) {
-  const message = `Hello Kishore Car Travels, I need the ${vehicle.name} for a trip. Please share the fare details.`;
+  const message = `Hello Kishore Car Travels, I need the ${vehicle.name} for a trip. Please share the booking details.`;
 
   return (
     <Card className="flex h-full flex-col overflow-hidden rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
@@ -59,7 +57,7 @@ export function FleetCard({ vehicle }: { vehicle: Vehicle }) {
         </p>
 
         {vehicle.features.length > 0 ? (
-          <ul className="flex flex-wrap gap-1.5">
+          <ul className="mt-auto flex flex-wrap gap-1.5 pt-1">
             {vehicle.features.slice(0, 3).map((feature) => (
               <li
                 key={feature}
@@ -72,16 +70,6 @@ export function FleetCard({ vehicle }: { vehicle: Vehicle }) {
           </ul>
         ) : null}
 
-        <p className="mt-auto pt-1 text-lg font-bold text-brand">
-          {vehicle.startingPrice
-            ? `Starting ${inr(vehicle.startingPrice)}`
-            : "Call for best price"}
-          {vehicle.perKm ? (
-            <span className="ml-2 text-xs font-medium text-muted">
-              ({inr(vehicle.perKm)}/km onwards)
-            </span>
-          ) : null}
-        </p>
       </CardContent>
 
       <CardFooter className="flex gap-2">

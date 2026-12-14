@@ -16,7 +16,7 @@ export function FaqSection() {
           <SectionHeading
             eyebrow="Good to know"
             title="Frequently asked questions"
-            sub="Fares, tolls, night charges and cancellations — answered plainly before you book."
+            sub="Booking, trips and cancellations — answered plainly before you book."
           />
           <Accordion
             type="single"

@@ -15,8 +15,6 @@ import {
   SITE_URL,
 } from "./seo";
 
-const inr = (n: number) => `\u20B9${n.toLocaleString("en-IN")}`;
-
 export function loader({ params }: LoaderFunctionArgs) {
   const route = getRoute(params.slug ?? "");
   if (!route) {
@@ -34,18 +32,14 @@ export const meta: MetaFunction<typeof loader> = ({ loaderData }) => {
   const time = route.timeHrs ? `, about ${route.timeHrs}` : "";
   return metaDescriptors({
     title: `${route.from} to ${route.to} Cab`,
-    description: `${route.title} cab with Kishore Car Travels — taxi service Khammam${distance ? `, ${distance}` : ""}${time}. Fares per vehicle, stops on the way and on-time pickup. Call or WhatsApp for the exact fare.`,
+    description: `${route.title} cab with Kishore Car Travels — taxi service Khammam${distance ? `, ${distance}` : ""}${time}. Vehicles for every group size, stops on the way and on-time pickup. Call or WhatsApp to book this trip.`,
     path: `/routes/${route.slug}`,
   });
 };
 
 export default function RouteDetail() {
   const { route } = useLoaderData<typeof loader>();
-  const startingFare = route.fares
-    .map((fare) => fare.fare)
-    .filter((fare): fare is number => typeof fare === "number")
-    .sort((a, b) => a - b)[0];
-  const fareMessage = `Hello Kishore Car Travels! I need a cab from ${route.from} to ${route.to}. Please share the fare details.`;
+  const bookingMessage = `Hello Kishore Car Travels! I need a cab from ${route.from} to ${route.to}. Please share the booking details.`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -63,14 +57,6 @@ export default function RouteDetail() {
             description: stop.note,
           })),
         },
-        offers: route.fares.map((fare) => ({
-          "@type": "Offer",
-          name: `${fare.vehicle} — ${route.title}`,
-          price: fare.fare,
-          priceCurrency: "INR",
-          availability: "https://schema.org/InStock",
-          url: `${SITE_URL}/routes/${route.slug}`,
-        })),
         provider: {
           "@type": "LocalBusiness",
           name: "Kishore Car Travels",
@@ -121,30 +107,20 @@ export default function RouteDetail() {
           </h1>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white/85">
             One-way drops and round trips from Khammam, with a clean AC car
-            and a driver who knows the road. Fare confirmed on WhatsApp
-            before you travel.
+            and a driver who knows the road. Call or WhatsApp to book
+            this trip.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <CTAButtons message={fareMessage} size="lg" />
-            <Button asChild size="lg" variant="secondary">
-              <a
-                href={buildWhatsAppLink(fareMessage)}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                Get fare on WhatsApp
-              </a>
-            </Button>
+            <CTAButtons message={bookingMessage} size="lg" />
           </div>
         </div>
       </section>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        {/* Distance / time / starting fare */}
+        {/* Distance / time */}
         <section
           aria-label="Route summary"
-          className="grid gap-4 py-10 sm:grid-cols-3 sm:py-12"
+          className="grid gap-4 py-10 sm:grid-cols-2 sm:py-12"
         >
           <div className="rounded-2xl bg-cream p-6 text-center">
             <RouteIcon className="mx-auto h-6 w-6 text-accent" aria-hidden="true" />
@@ -170,66 +146,42 @@ export default function RouteDetail() {
               <p className="mt-1 text-xs text-muted">TODO: verify</p>
             )}
           </div>
-          <div className="rounded-2xl bg-cream p-6 text-center">
-            <Check className="mx-auto h-6 w-6 text-accent" aria-hidden="true" />
-            <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-muted">
-              Starting fare
-            </p>
-            <p className="mt-1 font-display text-2xl font-extrabold text-brand">
-              {startingFare !== undefined ? inr(startingFare) : "Get Quote"}
-            </p>
-            <p className="mt-1 text-xs text-muted">One-way drop</p>
-          </div>
         </section>
 
         <div className="grid gap-12 pb-4 lg:grid-cols-[1.1fr_0.9fr]">
-          {/* Fare table */}
-          <section aria-labelledby="fares-heading">
+          {/* Vehicles */}
+          <section aria-labelledby="vehicles-heading">
             <h2
-              id="fares-heading"
+              id="vehicles-heading"
               className="font-display text-2xl font-extrabold text-brand sm:text-3xl"
             >
-              Fares by vehicle
+              Vehicles for this route
             </h2>
             <div className="road-divider mt-4" aria-hidden="true" />
-            <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-              <table className="w-full text-left text-base">
-                <thead>
-                  <tr className="bg-brand text-white">
-                    <th scope="col" className="px-5 py-3 font-semibold">
-                      Vehicle
-                    </th>
-                    <th scope="col" className="px-5 py-3 text-right font-semibold">
-                      One-way fare
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {route.fares.map((fare) => (
-                    <tr key={fare.vehicle} className="border-t border-slate-200">
-                      <td className="px-5 py-4 font-medium">{fare.vehicle}</td>
-                      <td className="px-5 py-4 text-right font-bold text-brand">
-                        {fare.fare !== undefined ? inr(fare.fare) : "Call for best price"}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <ul className="mt-6 space-y-3">
+              {route.vehicles.map((vehicle) => (
+                <li
+                  key={vehicle}
+                  className="flex items-center gap-3 rounded-2xl bg-cream px-5 py-4 font-medium"
+                >
+                  <Check className="h-5 w-5 shrink-0 text-accent" aria-hidden="true" />
+                  {vehicle}
+                </li>
+              ))}
+            </ul>
             <p className="mt-4 text-sm leading-relaxed text-muted">
-              Fares are starting estimates for a one-way drop — tolls, parking
-              and driver bata (on multi-day trips) are extra at actuals.
-              Message us on WhatsApp with your date for the exact fare.
+              Choose the vehicle that fits your group and luggage. Call or
+              WhatsApp to book this trip.
             </p>
             <div className="mt-5">
               <Button asChild variant="orange" size="lg">
                 <a
-                  href={buildWhatsAppLink(fareMessage)}
+                  href={buildWhatsAppLink(bookingMessage)}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                  Get fare on WhatsApp
+                  Book on WhatsApp
                 </a>
               </Button>
             </div>
@@ -300,10 +252,10 @@ export default function RouteDetail() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-white/85">
               One message is all it takes — we will confirm the car, the
-              pickup time and the full fare.
+              pickup time and your booking.
             </p>
             <div className="mt-6 flex flex-wrap justify-center">
-              <CTAButtons message={fareMessage} size="lg" />
+              <CTAButtons message={bookingMessage} size="lg" />
             </div>
           </div>
         </section>

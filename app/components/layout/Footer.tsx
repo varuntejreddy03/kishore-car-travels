@@ -60,8 +60,8 @@ export default function Footer() {
           </Link>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/80">
             Trusted car travels from Khammam — local taxis, outstation
-            trips, airport drops and temple tours. Safe rides, fair
-            prices, anytime.
+            trips, airport drops and temple tours. Safe rides, comfortable
+            cars, anytime.
           </p>
           <div className="mt-4 flex items-center gap-3">
             {site.instagram ? (
@@ -195,20 +195,6 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/15">
-        <p className="px-4 py-3 text-center text-xs text-white/50">
-          Destination photos via{" "}
-          <a
-            href="https://github.com/varuntejreddy03/kishore-car-travels/blob/main/IMAGE-CREDITS.md"
-            target="_blank"
-            rel="noreferrer"
-            className="underline underline-offset-2 hover:text-white/80"
-          >
-            Wikimedia Commons contributors (CC BY / CC BY-SA) and Pexels
-          </a>
-          . Full credits in IMAGE-CREDITS.md.
-        </p>
-      </div>
 
       {/* Builder credit */}
       <div className="border-t border-white/15">

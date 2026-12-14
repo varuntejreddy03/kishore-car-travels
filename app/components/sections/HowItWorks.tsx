@@ -20,8 +20,8 @@ const STEPS: Step[] = [
   },
   {
     icon: BadgeCheck,
-    title: "Confirm car & fare",
-    text: "We suggest the right car for your group and confirm the fare in writing before you commit.",
+    title: "Confirm your car",
+    text: "We suggest the right car for your group and confirm your booking in writing before you travel.",
   },
   {
     icon: CarFront,

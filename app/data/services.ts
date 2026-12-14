@@ -29,14 +29,14 @@ export const services: Service[] = [
     title: "Local Taxi in Khammam",
     short: "Hourly and full-day cabs anywhere in Khammam town.",
     description:
-      "Need a car for a few hours in Khammam? Our local taxis cover hospital visits, shopping, school runs, functions and sightseeing around town. Choose a simple hourly package with a fixed kilometre allowance, and pay per km only if you go beyond it. A local driver who knows every lane in Khammam picks you up at your doorstep, on time.",
+      "Need a car for a few hours in Khammam? Our local taxis cover hospital visits, shopping, school runs, functions and sightseeing around town. Choose a simple hourly or half-day booking and the car stays with you. A local driver who knows every lane in Khammam picks you up at your doorstep, on time.",
     icon: MapPin,
     image:
       "https://images.pexels.com/photos/14178831/pexels-photo-14178831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     imageAlt: "Yellow taxi driving through a city street",
     included: [
       "Doorstep pickup and drop anywhere in Khammam",
-      "Hourly and half-day packages with km allowance",
+      "Hourly and half-day bookings",
       "Clean, air-conditioned cars",
       "Local driver who knows the town well",
       "Waiting time included in the package",
@@ -45,7 +45,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: "What are the local hourly packages?",
-        a: "We offer 4-hour and 8-hour packages with a fixed kilometre allowance. Extra kilometres are billed per km. Share your plan on WhatsApp and we will suggest the package that works out cheapest for you.",
+        a: "We offer 4-hour and 8-hour bookings. Share your plan on WhatsApp and we will suggest the booking that suits your day best.",
       },
       {
         q: "Can the driver wait while I finish my work?",
@@ -53,7 +53,7 @@ export const services: Service[] = [
       },
       {
         q: "Do you pick up from villages around Khammam?",
-        a: "Yes, we serve nearby villages and mandals around Khammam. A small extra charge may apply depending on the distance from town.",
+        a: "Yes, we serve nearby villages and mandals around Khammam. Share your pickup point while booking so we can plan the timing.",
       },
     ],
   },
@@ -62,15 +62,15 @@ export const services: Service[] = [
     title: "Outstation Trips",
     short: "One-way and round-trip cabs from Khammam to anywhere.",
     description:
-      "Planning a trip out of Khammam? We run one-way drops and round trips to Hyderabad, Vijayawada, Warangal, Tirupati, Srisailam and anywhere else in Telangana and Andhra Pradesh. The fare is quoted upfront on WhatsApp, the car is clean and well-maintained, and the driver stays with you for the whole trip. Round trips work out cheaper when you are coming back the same day or after a stay.",
+      "Planning a trip out of Khammam? We run one-way drops and round trips to Hyderabad, Vijayawada, Warangal, Tirupati, Srisailam and anywhere else in Telangana and Andhra Pradesh. Your booking is confirmed on WhatsApp, the car is clean and well-maintained, and the driver stays with you for the whole trip — one-way or round trip.",
     icon: Route,
     image:
       "https://images.pexels.com/photos/15804640/pexels-photo-15804640.jpeg?auto=compress&cs=tinysrgb&w=1200",
     imageAlt: "White SUV on a winding mountain highway",
     included: [
       "One-way drops and round trips",
-      "Per-km billing with a daily minimum",
-      "Fuel included in the quoted fare",
+      "One-way and round-trip bookings",
+      "Fuel arranged for the trip",
       "Experienced outstation drivers",
       "Same driver for the whole trip",
       "Help planning halts and sightseeing",
@@ -78,12 +78,12 @@ export const services: Service[] = [
     bestFor: "Family holidays, weekend trips and one-way drops out of Khammam.",
     faqs: [
       {
-        q: "Is a one-way drop cheaper than a round trip?",
-        a: "For a single journey, a one-way drop is usually the cheapest option because you pay a fixed fare for that route. A round trip works out better when you need the car for the return journey too.",
+        q: "Should I book a one-way drop or a round trip?",
+        a: "For a single journey, a one-way drop is the simple choice. A round trip works better when you need the car for the return journey too — tell us your plan and we will arrange it.",
       },
       {
-        q: "How is the per-km fare calculated?",
-        a: "Outstation trips are billed per km from Khammam and back, with a minimum km per day. Tolls, parking and driver bata are extra at actuals, and we confirm all of it before you travel.",
+        q: "How do I book an outstation trip?",
+        a: "Share your destination, dates and group size on call or WhatsApp. We confirm the vehicle, pickup time and trip plan before you travel.",
       },
       {
         q: "Can we stop at places on the way?",
@@ -96,7 +96,7 @@ export const services: Service[] = [
     title: "Airport Pickup & Drop",
     short: "On-time airport transfers to Hyderabad RGIA and Vijayawada.",
     description:
-      "Never miss a flight because of a late cab. Our airport service covers Hyderabad Rajiv Gandhi International Airport (RGIA) and Vijayawada Gannavaram Airport, at any hour of the day or night. We track your flight timing, reach your home early, and wait at the airport with your name board on arrival. Fixed fares are confirmed on WhatsApp before the trip, so there is no haggling at 3 in the morning.",
+      "Never miss a flight because of a late cab. Our airport service covers Hyderabad Rajiv Gandhi International Airport (RGIA) and Vijayawada Gannavaram Airport, at any hour of the day or night. We track your flight timing, reach your home early, and wait at the airport with your name board on arrival. Your booking is confirmed on WhatsApp before the trip, so there is no confusion at 3 in the morning.",
     icon: Plane,
     image:
       "https://images.pexels.com/photos/2026324/pexels-photo-2026324.jpeg?auto=compress&cs=tinysrgb&w=1200",
@@ -104,7 +104,7 @@ export const services: Service[] = [
     included: [
       "Hyderabad RGIA and Vijayawada airport transfers",
       "24/7 service, including early-morning and late-night flights",
-      "Fixed fare confirmed before the trip",
+      "Booking confirmed before the trip",
       "Flight tracking for arrival pickups",
       "Extra space for luggage",
     ],
@@ -116,11 +116,11 @@ export const services: Service[] = [
       },
       {
         q: "What if my flight is delayed?",
-        a: "Share your flight number when you book. We track the arrival time and adjust the pickup, so you are not charged extra for a delay that is not your fault.",
+        a: "Share your flight number when you book. We track the arrival time and adjust the pickup, so your pickup is timed to your landing.",
       },
       {
-        q: "Is the airport fare fixed?",
-        a: "Yes. Airport drops are quoted as a fixed fare for the route and vehicle. Tolls and parking at the airport are extra at actuals.",
+        q: "Where will the driver meet us at the airport?",
+        a: "For drop-offs we take you right to departures. For pickups, share your flight number and the driver will meet you at arrivals with a name board.",
       },
     ],
   },
@@ -149,7 +149,7 @@ export const services: Service[] = [
       },
       {
         q: "Do you arrange multi-day pilgrimage trips?",
-        a: "Yes. For trips like Tirupati or Srisailam we plan multi-day itineraries with stays. Driver bata and your stay are charged separately and confirmed upfront.",
+        a: "Yes. For trips like Tirupati or Srisailam we plan multi-day itineraries with stays. We plan the itinerary and halts with you upfront.",
       },
       {
         q: "Is there space for elderly passengers?",
@@ -182,7 +182,7 @@ export const services: Service[] = [
       },
       {
         q: "Is car decoration included?",
-        a: "Basic flower decoration for the wedding car can be arranged. Tell us what you would like while booking and we will confirm the cost.",
+        a: "Basic flower decoration for the wedding car can be arranged. Tell us what you would like while booking and we will arrange it.",
       },
       {
         q: "Can the cars run between the venue and the hotel all day?",
@@ -195,14 +195,14 @@ export const services: Service[] = [
     title: "Corporate / Employee Travel",
     short: "Reliable daily travel for offices and staff.",
     description:
-      "Offices, schools and businesses in Khammam trust us for daily employee pickups, client visits and outstation business travel. We offer monthly billing, fixed routes and timings, and a single point of contact for all your bookings. Clean cars, punctual drivers and a proper bill at the end of the month — travel taken care of, without chasing cabs every day.",
+      "Offices, schools and businesses in Khammam trust us for daily employee pickups, client visits and outstation business travel. We offer monthly arrangements, fixed routes and timings, and a single point of contact for all your bookings. Clean cars and punctual drivers — travel taken care of, without chasing cabs every day.",
     icon: Briefcase,
     image:
       "https://images.pexels.com/photos/8425386/pexels-photo-8425386.jpeg?auto=compress&cs=tinysrgb&w=1200",
     imageAlt: "Businessman stepping out of a premium sedan at an office",
     included: [
       "Daily employee pickup and drop routes",
-      "Monthly billing with a proper invoice",
+      "Monthly arrangements for regular routes",
       "Fixed timings and regular drivers",
       "Cars for client visits and outstation work",
       "One point of contact for all bookings",
@@ -211,11 +211,11 @@ export const services: Service[] = [
     faqs: [
       {
         q: "Do you offer monthly contracts?",
-        a: "Yes. For regular daily routes we offer monthly contracts with fixed timings and monthly billing. Call us to discuss your routes and headcount.",
+        a: "Yes. For regular daily routes we offer monthly arrangements with fixed timings. Call us to discuss your routes and headcount.",
       },
       {
-        q: "Can we get a GST invoice?",
-        a: "Yes, we provide a proper bill for corporate bookings. Share your company and GST details when you book.",
+        q: "Can you handle multiple office routes?",
+        a: "Yes. Share your routes, timings and headcount, and we will plan cars and regular drivers for each route.",
       },
       {
         q: "What if an employee's timing changes?",
@@ -271,13 +271,13 @@ export const services: Service[] = [
       "Hourly, half-day and full-day hire",
       "Outstation trips in your own car",
       "Drivers who know Khammam routes well",
-      "Simple per-day charges, confirmed upfront",
+      "Hourly, half-day and full-day options",
     ],
     bestFor: "Anyone who owns a car but needs a trusted driver for a trip or a function.",
     faqs: [
       {
-        q: "How is a driver-only booking charged?",
-        a: "Driver hire is charged per day (or per hour for short local work), plus driver bata for outstation trips. The rate is confirmed before the trip.",
+        q: "How do I book a driver for my car?",
+        a: "Tell us the date, timing and where you are going on call or WhatsApp. We confirm the driver for a few hours, a full day, or an outstation trip in your own car.",
       },
       {
         q: "Do you provide a driver at short notice?",

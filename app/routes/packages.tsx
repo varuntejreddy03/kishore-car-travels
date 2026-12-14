@@ -6,7 +6,7 @@ import { makeMeta, PageHeader } from "./seo";
 export const meta = makeMeta({
   title: "Tour Packages from Khammam",
   description:
-    "Temple & tour packages from Khammam: Bhadrachalam Sri Rama Temple, Papikondalu, Kinnerasani, Vijayawada Kanaka Durga, Tirupati, Srisailam and Yadagirigutta — with itinerary, inclusions and starting prices. Enquire on WhatsApp.",
+    "Temple & tour packages from Khammam: Bhadrachalam Sri Rama Temple, Papikondalu, Kinnerasani, Vijayawada Kanaka Durga, Tirupati, Srisailam and Yadagirigutta — with itinerary and inclusions. Enquire on WhatsApp to book.",
   path: "/packages",
 });
 
@@ -22,7 +22,7 @@ export default function PackagesIndex() {
         <SectionHeading
           eyebrow="Packages"
           title="Pick a trip, we'll handle the drive"
-          sub="Each package page shows the day-by-day plan, what is included and what is not — so the total cost is clear before you book."
+          sub="Each package page shows the day-by-day plan, what is included and what is not — so you know exactly how your trip will run."
         />
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {packages.map((pkg) => (

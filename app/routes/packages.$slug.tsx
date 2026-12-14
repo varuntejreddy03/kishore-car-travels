@@ -13,8 +13,6 @@ import {
   SITE_URL,
 } from "./seo";
 
-const inr = (n: number) => `\u20B9${n.toLocaleString("en-IN")}`;
-
 export function loader({ params }: LoaderFunctionArgs) {
   const pkg = getPackage(params.slug ?? "");
   if (!pkg) {
@@ -30,14 +28,14 @@ export const meta: MetaFunction<typeof loader> = ({ loaderData }) => {
   const { pkg } = loaderData;
   return metaDescriptors({
     title: pkg.title,
-    description: `${pkg.title} — ${pkg.duration} tour package from Khammam with Kishore Car Travels. ${pkg.highlights[0] ?? ""} Clean AC car, experienced driver and doorstep pickup. Enquire on WhatsApp for the fare.`,
+    description: `${pkg.title} — ${pkg.duration} tour package from Khammam with Kishore Car Travels. ${pkg.highlights[0] ?? ""} Clean AC car, experienced driver and doorstep pickup. Call or WhatsApp to book this trip.`,
     path: `/packages/${pkg.slug}`,
   });
 };
 
 export default function PackageDetail() {
   const { pkg } = useLoaderData<typeof loader>();
-  const message = `Hello Kishore Car Travels! I would like to enquire about the ${pkg.title} (${pkg.duration}) package. Please share the details and fare.`;
+  const message = `Hello Kishore Car Travels! I would like to enquire about the ${pkg.title} (${pkg.duration}) package. Please share the trip details.`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -53,13 +51,6 @@ export default function PackageDetail() {
         name: `${step.day} — ${step.title}`,
         description: step.detail,
       })),
-    },
-    offers: {
-      "@type": "Offer",
-      price: pkg.startingPrice,
-      priceCurrency: "INR",
-      availability: "https://schema.org/InStock",
-      url: `${SITE_URL}/packages/${pkg.slug}`,
     },
     provider: {
       "@type": "LocalBusiness",
@@ -108,9 +99,6 @@ export default function PackageDetail() {
             {pkg.highlights[0]}
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-4">
-            <p className="font-display text-2xl font-extrabold text-white">
-              {pkg.startingPrice ? `Starting ${inr(pkg.startingPrice)}` : "Get Quote"}
-            </p>
             <Button asChild size="lg" variant="orange">
               <a
                 href={buildWhatsAppLink(message)}
@@ -219,11 +207,6 @@ export default function PackageDetail() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-5 border-t border-slate-200 pt-4 text-sm leading-relaxed text-muted">
-                Driver bata, tolls, parking and permits are not included in
-                the package price — they are charged at actuals and confirmed
-                before the trip, so there are no surprises.
-              </p>
             </div>
           </div>
         </section>
@@ -235,10 +218,8 @@ export default function PackageDetail() {
               Book the {pkg.title} trip
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-white/85">
-              {pkg.startingPrice
-                ? `Starting at ${inr(pkg.startingPrice)} — the exact fare depends on the vehicle and your dates. `
-                : "The fare depends on the vehicle and your dates. "}
-              Message us on WhatsApp and we will confirm everything in writing.
+              Tell us your dates and group size — message us on WhatsApp and
+              we will confirm your booking in writing.
             </p>
             <div className="mt-6 flex flex-wrap justify-center">
               <CTAButtons message={message} size="lg" />

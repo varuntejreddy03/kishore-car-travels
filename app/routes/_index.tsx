@@ -16,7 +16,7 @@ import { faqJsonLd, JsonLd, localBusinessJsonLd, OG_IMAGE, SITE_URL } from "./se
 
 const TITLE = "Kishore Car Travels – Car Rentals & Taxi Service in Khammam";
 const DESCRIPTION =
-  "Trusted car travels in Khammam — taxi service Khammam for local trips, outstation cabs, Khammam to Hyderabad airport cab and temple tours. Safe rides, fair prices, anytime.";
+  "Trusted car travels in Khammam — taxi service Khammam for local trips, outstation cabs, Khammam to Hyderabad airport cab and temple tours. Safe rides. Comfortable cars. Anytime.";
 
 export const meta: MetaFunction = () => [
   { title: TITLE },

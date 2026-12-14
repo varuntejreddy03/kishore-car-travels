@@ -5,7 +5,7 @@ import { makeMeta, PageHeader } from "./seo";
 export const meta = makeMeta({
   title: "Terms of Service",
   description:
-    "Terms of service for Kishore Car Travels, Khammam — booking, fares, driver bata, tolls and parking, and responsibilities when you hire a car with us.",
+    "Terms of service for Kishore Car Travels, Khammam — booking, your trip, and responsibilities when you hire a car with us.",
   path: "/terms",
 });
 
@@ -25,7 +25,7 @@ export default function Terms() {
             </h2>
             <p className="mt-3">
               A booking is confirmed once we agree the vehicle, pickup time
-              and fare with you — usually on WhatsApp — and, where asked, a
+              and trip plan with you — usually on WhatsApp — and, where asked, a
               small advance is received. We share the booking confirmation
               on WhatsApp once the advance is received. The balance is paid
               at the end of the trip.
@@ -33,17 +33,14 @@ export default function Terms() {
           </div>
           <div>
             <h2 className="font-display text-xl font-extrabold text-brand">
-              Fares and extra charges
+              Your trip
             </h2>
             <p className="mt-3">
-              The fare quoted to you covers the vehicle, fuel and driver for
-              the agreed trip. Toll tax, state permit charges, parking fees
-              and driver bata (the driver&apos;s daily allowance on
-              multi-day trips) are extra and are paid at actuals. Night
-              driving charges, where applicable, are confirmed at the time
-              of booking. Outstation trips are billed per kilometre from
-              Khammam and back, subject to a minimum distance per day,
-              unless a fixed one-way fare was agreed.
+              Your booking covers the vehicle, fuel and driver for the
+              agreed trip, with the route, halts and timings confirmed at
+              the time of booking. If your plan changes on the way, tell
+              the driver and us as early as you can so we can adjust the
+              trip for you.
             </p>
           </div>
           <div>

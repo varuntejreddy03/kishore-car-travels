@@ -30,7 +30,7 @@ export const testimonials = [
   {
     name: "Ramesh Kumar",
     trip: "Khammam to Hyderabad Airport",
-    text: "The driver reached on time, the car was clean and cool, and the fare was exactly what was quoted on the phone. No last-minute surprises at all.",
+    text: "The driver reached on time, the car was clean and cool, and the booking was confirmed clearly on the phone. No last-minute surprises at all.",
     rating: 5,
   },
   {
@@ -55,35 +55,35 @@ export const testimonials = [
 
 export const faqs = [
   {
-    q: "How is the fare calculated for outstation trips?",
-    a: "Outstation trips are billed per kilometre from Khammam and back, with a minimum distance per day. The exact per-km rate depends on the vehicle you choose. Call or WhatsApp us with your destination and dates and we will confirm the full fare in writing before the trip — fuel is included, and there are no hidden charges.",
+    q: "How do I book a car for an outstation trip?",
+    a: "Call or WhatsApp us with your destination, dates and group size. We will suggest the right vehicle and confirm your booking in writing before the trip.",
   },
   {
-    q: "What is driver bata, and is it included in the fare?",
-    a: "Driver bata is the driver's daily allowance for food and stay on multi-day trips. It is charged separately from the fare and is not included in the quoted per-km rate. We always tell you the bata amount upfront when you book, so the total cost is clear before you travel.",
+    q: "Which vehicles can I choose from?",
+    a: "Sedan for small families, SUV (Ertiga) for families of six, Innova / Innova Crysta for extra comfort, and a 12-seater Tempo Traveller for groups. Tell us your group size and we will help you pick.",
   },
   {
-    q: "Are tolls and parking charges included?",
-    a: "No. Toll tax, state permit charges and parking fees are extra and are paid at actuals during the trip. The driver keeps the receipts and shows them to you, so you only pay what was actually spent.",
+    q: "Can you plan halts and sightseeing on the way?",
+    a: "Yes. Short halts for food, rest and photos are part of the trip. For longer sightseeing stops, tell us your plan while booking so we can plan the day properly.",
   },
   {
-    q: "Is there a night driving charge?",
-    a: "For trips that run late at night or start very early in the morning, a small night charge may apply, depending on the vehicle and the timings. We confirm this when you book — it is never added silently to the bill.",
+    q: "Do you run trips late at night or early in the morning?",
+    a: "Yes, we are available 24/7 — including early-morning airport drops and late-night arrivals. Share your timing while booking and the driver will reach your door on time.",
   },
   {
-    q: "Do I need to pay an advance to confirm my booking?",
-    a: "A small advance confirms your booking, especially for airport drops, weddings and long outstation trips. The balance is paid at the end of the trip. We share the booking confirmation on WhatsApp once the advance is received.",
+    q: "How do I confirm my booking?",
+    a: "Once you share your trip details on call or WhatsApp, we confirm the vehicle and pickup time and share the booking confirmation with you on WhatsApp.",
   },
   {
     q: "What is the cancellation policy?",
-    a: "You can cancel a booking by calling or messaging us. Cancellations made well in advance are refunded as per the policy on our cancellation page; for same-day cancellations a small charge may apply because the car and driver were already reserved for you.",
+    a: "You can cancel a booking by calling or messaging us. Please see our cancellation page for the details, and tell us as early as you can so we can release the car and driver.",
   },
   {
-    q: "How does per-km outstation billing work?",
-    a: "The meter starts at Khammam when the car leaves for your trip and ends when it returns to Khammam. You pay the per-km rate for the total distance travelled, subject to a minimum km per day. One-way drops are quoted as a fixed fare instead — ask us for the best option for your route.",
+    q: "Can I book a one-way drop?",
+    a: "Yes, one-way drops and round trips are both available on our popular routes. Tell us where you are going and we will arrange the right car.",
   },
   {
     q: "Can I book a car for a few hours inside Khammam?",
-    a: "Yes. For local use we offer hourly and half-day packages with a fixed km allowance — ideal for shopping, hospital visits, functions and local sightseeing. Extra kilometres beyond the package are billed per km.",
+    a: "Yes. For local use we offer hourly and half-day bookings — ideal for shopping, hospital visits, functions and local sightseeing. The car and driver stay with you for the booking.",
   },
 ];

@@ -7,7 +7,7 @@ export type RouteItem = {
   timeHrs?: string;
   highlights: string[];
   stops: { name: string; note: string }[];
-  fares: { vehicle: string; fare?: number }[];
+  vehicles: string[];
   image: string;
   imageAlt: string;
   faqs: { q: string; a: string }[];
@@ -19,7 +19,7 @@ export const routes: RouteItem[] = [
     from: "Khammam",
     to: "Hyderabad",
     title: "Khammam to Hyderabad",
-    // TODO: verify distance and fare with client
+    // TODO: verify distance with client
     distanceKm: 200,
     timeHrs: "4 hrs",
     highlights: [
@@ -34,28 +34,22 @@ export const routes: RouteItem[] = [
       { name: "LB Nagar", note: "Entry point into Hyderabad city." },
       { name: "Your destination", note: "Doorstep drop anywhere in Hyderabad." },
     ],
-    fares: [
-      // TODO: verify distance and fare with client
-      { vehicle: "Sedan", fare: 2800 },
-      { vehicle: "SUV", fare: 3500 },
-      { vehicle: "Innova", fare: 4500 },
-      { vehicle: "Tempo Traveller", fare: 6500 },
-    ],
+    vehicles: ["Sedan", "SUV (Ertiga)", "Innova / Innova Crysta", "Tempo Traveller"],
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Iconic_Charminar_in_Hyderabad%2C_India.jpg/1280px-Iconic_Charminar_in_Hyderabad%2C_India.jpg",
     imageAlt: "Charminar in Hyderabad with crowds in front",
     faqs: [
       {
-        q: "What is the fare for Khammam to Hyderabad?",
-        a: "Fares depend on the vehicle — Sedan, SUV, Innova or Tempo Traveller. The fare shown is a starting estimate; message us on WhatsApp for the exact fare for your date.",
+        q: "Which vehicles are available for Khammam to Hyderabad?",
+        a: "Sedan, SUV (Ertiga), Innova / Innova Crysta and Tempo Traveller — choose by your group size and luggage. Call or WhatsApp to book this trip.",
       },
       {
         q: "How long does the trip take?",
         a: "About 4 hours by road, depending on traffic and halts. Early-morning starts are usually the fastest.",
       },
       {
-        q: "Is this a one-way or round-trip fare?",
-        a: "The starting fare is for a one-way drop. For a round trip on the same day, ask us for a combined quote — it usually works out cheaper.",
+        q: "Can I book a one-way drop or a round trip?",
+        a: "Both are available. Tell us your plan on WhatsApp and we will arrange the car for a one-way drop or a same-day round trip.",
       },
     ],
   },
@@ -64,27 +58,21 @@ export const routes: RouteItem[] = [
     from: "Khammam",
     to: "Hyderabad Airport (RGIA)",
     title: "Khammam to Hyderabad Airport",
-    // TODO: verify distance and fare with client
+    // TODO: verify distance with client
     distanceKm: 225,
     timeHrs: "4.5 hrs",
     highlights: [
       "Direct drop to RGIA departures",
       "Early-morning and late-night service",
       "Flight tracking for arrival pickups",
-      "Fixed fare confirmed before the trip",
+      "Booking confirmed before the trip",
     ],
     stops: [
       { name: "Suryapet", note: "Quick halt for food on the way." },
       { name: "Outer Ring Road", note: "Fast entry towards the airport." },
       { name: "RGIA Airport", note: "Drop at departures, pickup at arrivals." },
     ],
-    fares: [
-      // TODO: verify distance and fare with client
-      { vehicle: "Sedan", fare: 3200 },
-      { vehicle: "SUV", fare: 4000 },
-      { vehicle: "Innova", fare: 5000 },
-      { vehicle: "Tempo Traveller", fare: 7000 },
-    ],
+    vehicles: ["Sedan", "SUV (Ertiga)", "Innova / Innova Crysta", "Tempo Traveller"],
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/RGIA_26112021_2.jpg/1280px-RGIA_26112021_2.jpg",
     imageAlt: "Rajiv Gandhi International Airport terminal, Hyderabad",
@@ -98,8 +86,8 @@ export const routes: RouteItem[] = [
         a: "Yes. Share your flight number and we track the arrival time, so the driver reaches the airport when your flight lands.",
       },
       {
-        q: "Is parking at the airport included?",
-        a: "No, airport parking is extra at actuals. The drop fare is fixed; only parking and tolls are added.",
+        q: "Where will the driver meet us at the airport?",
+        a: "For drop-offs we take you right to departures. For pickups, share your flight number and the driver will meet you at arrivals with a name board.",
       },
     ],
   },
@@ -108,7 +96,7 @@ export const routes: RouteItem[] = [
     from: "Khammam",
     to: "Vijayawada",
     title: "Khammam to Vijayawada",
-    // TODO: verify distance and fare with client
+    // TODO: verify distance with client
     distanceKm: 110,
     timeHrs: "2.5 hrs",
     highlights: [
@@ -123,13 +111,7 @@ export const routes: RouteItem[] = [
       { name: "Kanaka Durga Temple", note: "The city's most-visited temple." },
       { name: "Your destination", note: "Doorstep drop anywhere in Vijayawada." },
     ],
-    fares: [
-      // TODO: verify distance and fare with client
-      { vehicle: "Sedan", fare: 1800 },
-      { vehicle: "SUV", fare: 2200 },
-      { vehicle: "Innova", fare: 2800 },
-      { vehicle: "Tempo Traveller", fare: 4200 },
-    ],
+    vehicles: ["Sedan", "SUV (Ertiga)", "Innova / Innova Crysta", "Tempo Traveller"],
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Indrakeeladri_and_Prakasam_Barrage_from_Tadepalli_%2802%29.jpg/1280px-Indrakeeladri_and_Prakasam_Barrage_from_Tadepalli_%2802%29.jpg",
     imageAlt: "Prakasam Barrage across the Krishna river at Vijayawada",
@@ -143,8 +125,8 @@ export const routes: RouteItem[] = [
         a: "Yes, we do pickups and drops at Vijayawada Gannavaram Airport as well. Mention the airport when you book.",
       },
       {
-        q: "What is the fare for a same-day round trip?",
-        a: "Round-trip fares are quoted per km with a daily minimum. Message us with your plan and we will share the full quote.",
+        q: "How do I book a same-day round trip?",
+        a: "Message us on WhatsApp with your date, pickup point and group size, and we will confirm the car for your round trip.",
       },
     ],
   },
@@ -153,7 +135,7 @@ export const routes: RouteItem[] = [
     from: "Khammam",
     to: "Bhadrachalam",
     title: "Khammam to Bhadrachalam",
-    // TODO: verify distance and fare with client
+    // TODO: verify distance with client
     distanceKm: 120,
     timeHrs: "3 hrs",
     highlights: [
@@ -168,13 +150,7 @@ export const routes: RouteItem[] = [
       { name: "Sri Rama Temple", note: "Darshan and prasadam." },
       { name: "Parnasala (optional)", note: "A short detour for the Ramayana site." },
     ],
-    fares: [
-      // TODO: verify distance and fare with client
-      { vehicle: "Sedan", fare: 2000 },
-      { vehicle: "SUV", fare: 2500 },
-      { vehicle: "Innova", fare: 3200 },
-      { vehicle: "Tempo Traveller", fare: 4800 },
-    ],
+    vehicles: ["Sedan", "SUV (Ertiga)", "Innova / Innova Crysta", "Tempo Traveller"],
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/A_view_of_Sree_Seetha_Ramachandraswamy_temple_from_a_nearby_hotel.jpg/1280px-A_view_of_Sree_Seetha_Ramachandraswamy_temple_from_a_nearby_hotel.jpg",
     imageAlt: "Sri Seetha Ramachandraswamy Temple at Bhadrachalam",
@@ -198,7 +174,7 @@ export const routes: RouteItem[] = [
     from: "Khammam",
     to: "Warangal",
     title: "Khammam to Warangal",
-    // TODO: verify distance and fare with client
+    // TODO: verify distance with client
     distanceKm: 120,
     timeHrs: "2.5 hrs",
     highlights: [
@@ -213,13 +189,7 @@ export const routes: RouteItem[] = [
       { name: "Bhadrakali Temple", note: "Lakeside temple visit." },
       { name: "Your destination", note: "Doorstep drop anywhere in Warangal." },
     ],
-    fares: [
-      // TODO: verify distance and fare with client
-      { vehicle: "Sedan", fare: 1900 },
-      { vehicle: "SUV", fare: 2400 },
-      { vehicle: "Innova", fare: 3000 },
-      { vehicle: "Tempo Traveller", fare: 4500 },
-    ],
+    vehicles: ["Sedan", "SUV (Ertiga)", "Innova / Innova Crysta", "Tempo Traveller"],
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Ornate_Panels_of_Lions_and_Elephants_Warangal_Fort.jpg/1280px-Ornate_Panels_of_Lions_and_Elephants_Warangal_Fort.jpg",
     imageAlt: "Carved stone panels at Warangal Fort",
@@ -233,8 +203,8 @@ export const routes: RouteItem[] = [
         a: "Yes, Warangal's lakes and parks make it a good family outing. A Tempo Traveller works well for larger groups.",
       },
       {
-        q: "What is the fare for a Warangal round trip?",
-        a: "Round trips are billed per km with a daily minimum. Message us with your plan for the exact quote.",
+        q: "How do I book a Warangal round trip?",
+        a: "Message us on WhatsApp with your date and plan, and we will confirm the car and pickup time for your round trip.",
       },
     ],
   },
@@ -243,7 +213,7 @@ export const routes: RouteItem[] = [
     from: "Khammam",
     to: "Suryapet",
     title: "Khammam to Suryapet",
-    // TODO: verify distance and fare with client
+    // TODO: verify distance with client
     distanceKm: 90,
     timeHrs: "2 hrs",
     highlights: [
@@ -257,13 +227,7 @@ export const routes: RouteItem[] = [
       { name: "Musi River bridge", note: "A scenic crossing on the edge of town." },
       { name: "Your destination", note: "Doorstep drop anywhere in Suryapet." },
     ],
-    fares: [
-      // TODO: verify distance and fare with client
-      { vehicle: "Sedan", fare: 1500 },
-      { vehicle: "SUV", fare: 1900 },
-      { vehicle: "Innova", fare: 2400 },
-      { vehicle: "Tempo Traveller", fare: 3600 },
-    ],
+    vehicles: ["Sedan", "SUV (Ertiga)", "Innova / Innova Crysta", "Tempo Traveller"],
     image:
       "https://images.pexels.com/photos/33029445/pexels-photo-33029445/free-photo-of-scenic-aerial-view-of-a-busy-highway.jpeg?auto=compress&cs=tinysrgb&w=1200",
     imageAlt: "Aerial view of a multi-lane highway through green countryside",
@@ -274,11 +238,11 @@ export const routes: RouteItem[] = [
       },
       {
         q: "Can I book a one-way drop to Suryapet?",
-        a: "Yes, one-way drops are available at a fixed fare. Round trips are quoted per km.",
+        a: "Yes, one-way drops and round trips are both available. Call or WhatsApp to book this trip.",
       },
       {
         q: "Do you run this route at night?",
-        a: "Yes, we are available 24/7. Night trips are charged with a small night charge, confirmed while booking.",
+        a: "Yes, we are available 24/7, including late-night and early-morning trips. Tell us your timing while booking.",
       },
     ],
   },
@@ -287,7 +251,7 @@ export const routes: RouteItem[] = [
     from: "Khammam",
     to: "Kothagudem",
     title: "Khammam to Kothagudem",
-    // TODO: verify distance and fare with client
+    // TODO: verify distance with client
     distanceKm: 70,
     timeHrs: "1.5 hrs",
     highlights: [
@@ -301,13 +265,7 @@ export const routes: RouteItem[] = [
       { name: "Kinnerasani (optional)", note: "Scenic detour for nature lovers." },
       { name: "Your destination", note: "Doorstep drop anywhere in Kothagudem." },
     ],
-    fares: [
-      // TODO: verify distance and fare with client
-      { vehicle: "Sedan", fare: 1200 },
-      { vehicle: "SUV", fare: 1500 },
-      { vehicle: "Innova", fare: 2000 },
-      { vehicle: "Tempo Traveller", fare: 3000 },
-    ],
+    vehicles: ["Sedan", "SUV (Ertiga)", "Innova / Innova Crysta", "Tempo Traveller"],
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Dummugudem_Barrage_on_Godavari_Khammam_District.jpg/1280px-Dummugudem_Barrage_on_Godavari_Khammam_District.jpg",
     imageAlt: "Barrage on the Godavari river in the Kothagudem region",
@@ -322,7 +280,7 @@ export const routes: RouteItem[] = [
       },
       {
         q: "Is a Sedan enough for this route?",
-        a: "Yes, for 4 passengers a Sedan is comfortable and the most economical choice.",
+        a: "Yes, for 4 passengers a Sedan is comfortable for the journey.",
       },
     ],
   },

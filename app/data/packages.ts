@@ -5,7 +5,6 @@ export type TripPackage = {
   highlights: string[];
   image: string;
   imageAlt: string;
-  startingPrice?: number;
   itinerary: { day: string; title: string; detail: string }[];
   inclusions: string[];
   exclusions: string[];
@@ -25,8 +24,6 @@ export const packages: TripPackage[] = [
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Sri_sita_rama_temple_bhadrachalam_goupuram_view.jpg/1280px-Sri_sita_rama_temple_bhadrachalam_goupuram_view.jpg",
     imageAlt: "Golden gopuram of Sri Sita Ramachandra Swamy Temple, Bhadrachalam",
-    // TODO: verify with client — starting price is a placeholder.
-    startingPrice: 2800,
     itinerary: [
       {
         day: "Day 1",
@@ -50,14 +47,12 @@ export const packages: TripPackage[] = [
     inclusions: [
       "Clean AC car with an experienced driver",
       "Doorstep pickup and drop in Khammam",
-      "Fuel charges",
+      "Fuel for the trip",
       "Sightseeing as per the itinerary",
       "Flexible halts for food and rest",
     ],
     exclusions: [
-      "Driver bata (charged separately)",
-      "Toll tax, parking and state permits at actuals",
-      "Temple darshan tickets and special entry charges",
+      "Temple darshan tickets",
       "Food, stay and personal expenses",
     ],
   },
@@ -74,8 +69,6 @@ export const packages: TripPackage[] = [
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Papikondalu_03.jpg/1280px-Papikondalu_03.jpg",
     imageAlt: "Sunset over Papikondalu hills across the Godavari river",
-    // TODO: verify with client — starting price is a placeholder.
-    startingPrice: 6500,
     itinerary: [
       {
         day: "Day 1",
@@ -99,14 +92,12 @@ export const packages: TripPackage[] = [
     inclusions: [
       "Clean AC car with an experienced driver",
       "Doorstep pickup and drop in Khammam",
-      "Fuel charges",
+      "Fuel for the trip",
       "Boat ride coordination and trip planning",
       "Flexible halts for food and rest",
     ],
     exclusions: [
-      "Driver bata (charged separately)",
-      "Toll tax, parking and state permits at actuals",
-      "Boat tickets and stay charges",
+      "Boat tickets and stay",
       "Food and personal expenses",
     ],
   },
@@ -123,8 +114,6 @@ export const packages: TripPackage[] = [
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Kinnarsani_Dam_08.JPG/1280px-Kinnarsani_Dam_08.JPG",
     imageAlt: "Kinnerasani Dam spillway releasing water",
-    // TODO: verify with client — starting price is a placeholder.
-    startingPrice: 2200,
     itinerary: [
       {
         day: "Day 1",
@@ -148,13 +137,11 @@ export const packages: TripPackage[] = [
     inclusions: [
       "Clean AC car with an experienced driver",
       "Doorstep pickup and drop in Khammam",
-      "Fuel charges",
+      "Fuel for the trip",
       "Sightseeing as per the itinerary",
       "Flexible halts for food and rest",
     ],
     exclusions: [
-      "Driver bata (charged separately)",
-      "Toll tax, parking and entry permits at actuals",
       "Sanctuary entry tickets",
       "Food and personal expenses",
     ],
@@ -172,8 +159,6 @@ export const packages: TripPackage[] = [
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/KANAKADURGA_TEMPLE_VIJAYAWADA_AP_-_panoramio.jpg/1280px-KANAKADURGA_TEMPLE_VIJAYAWADA_AP_-_panoramio.jpg",
     imageAlt: "Gopuram of Kanaka Durga Temple, Vijayawada",
-    // TODO: verify with client — starting price is a placeholder.
-    startingPrice: 2500,
     itinerary: [
       {
         day: "Day 1",
@@ -197,14 +182,12 @@ export const packages: TripPackage[] = [
     inclusions: [
       "Clean AC car with an experienced driver",
       "Doorstep pickup and drop in Khammam",
-      "Fuel charges",
+      "Fuel for the trip",
       "Sightseeing as per the itinerary",
       "Flexible halts for food and rest",
     ],
     exclusions: [
-      "Driver bata (charged separately)",
-      "Toll tax, parking and state permits at actuals",
-      "Temple darshan tickets and special entry charges",
+      "Temple darshan tickets",
       "Food and personal expenses",
     ],
   },
@@ -221,8 +204,6 @@ export const packages: TripPackage[] = [
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg",
     imageAlt: "Tirumala Venkateswara Temple with green hills behind",
-    // TODO: verify with client — starting price is a placeholder.
-    startingPrice: 9500,
     itinerary: [
       {
         day: "Day 1",
@@ -246,14 +227,12 @@ export const packages: TripPackage[] = [
     inclusions: [
       "Clean AC car with an experienced driver",
       "Doorstep pickup and drop in Khammam",
-      "Fuel charges",
+      "Fuel for the trip",
       "Multi-day trip planning around darshan timings",
       "Flexible halts for food and rest",
     ],
     exclusions: [
-      "Driver bata (charged separately)",
-      "Toll tax, parking and state permits at actuals",
-      "Darshan tickets, stay and food charges",
+      "Darshan tickets, stay and food",
       "Personal expenses",
     ],
   },
@@ -270,8 +249,6 @@ export const packages: TripPackage[] = [
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Srisailam_Entrance_Gopuram.jpg/1280px-Srisailam_Entrance_Gopuram.jpg",
     imageAlt: "Entrance gopuram of Srisailam Mallikarjuna Temple",
-    // TODO: verify with client — starting price is a placeholder.
-    startingPrice: 8500,
     itinerary: [
       {
         day: "Day 1",
@@ -295,14 +272,12 @@ export const packages: TripPackage[] = [
     inclusions: [
       "Clean AC car with an experienced driver",
       "Doorstep pickup and drop in Khammam",
-      "Fuel charges",
+      "Fuel for the trip",
       "Multi-day trip planning",
       "Flexible halts for food and rest",
     ],
     exclusions: [
-      "Driver bata (charged separately)",
-      "Toll tax, parking and forest permits at actuals",
-      "Darshan tickets, stay and food charges",
+      "Darshan tickets, stay and food",
       "Personal expenses",
     ],
   },
@@ -319,8 +294,6 @@ export const packages: TripPackage[] = [
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Yadadri_Temple_on_the_hilltop.jpg/1280px-Yadadri_Temple_on_the_hilltop.jpg",
     imageAlt: "Yadadri Lakshmi Narasimha Temple illuminated at twilight",
-    // TODO: verify with client — starting price is a placeholder.
-    startingPrice: 3200,
     itinerary: [
       {
         day: "Day 1",
@@ -344,14 +317,12 @@ export const packages: TripPackage[] = [
     inclusions: [
       "Clean AC car with an experienced driver",
       "Doorstep pickup and drop in Khammam",
-      "Fuel charges",
+      "Fuel for the trip",
       "Sightseeing as per the itinerary",
       "Flexible halts for food and rest",
     ],
     exclusions: [
-      "Driver bata (charged separately)",
-      "Toll tax, parking and state permits at actuals",
-      "Temple darshan tickets and special entry charges",
+      "Temple darshan tickets",
       "Food and personal expenses",
     ],
   },

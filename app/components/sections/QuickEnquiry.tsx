@@ -104,7 +104,7 @@ export function QuickEnquiry() {
     <Card className="rounded-2xl shadow-xl">
       <CardHeader className="pb-3">
         <CardTitle className="font-display text-xl text-brand">
-          Get your fare on WhatsApp
+          Book your car on WhatsApp
         </CardTitle>
         <p className="text-sm text-muted">
           Fill in your trip — no account, no waiting.
@@ -331,7 +331,7 @@ export function QuickEnquiry() {
               className="w-full"
               disabled={isSubmitting}
             >
-              Get Fare on WhatsApp
+              Book on WhatsApp
             </Button>
             <p className="mt-3 text-center text-sm text-muted">
               or call{" "}

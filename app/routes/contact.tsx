@@ -8,7 +8,7 @@ import { JsonLd, localBusinessJsonLd, makeMeta, PageHeader } from "./seo";
 export const meta = makeMeta({
   title: "Contact Us",
   description:
-    "Contact Kishore Car Travels in Khammam — call or WhatsApp for a car booking, fare quote or custom trip plan. Office at Mamillagudem, Khammam, Telangana. Available 24/7.",
+    "Contact Kishore Car Travels in Khammam — call or WhatsApp for a car booking or custom trip plan. Office at Mamillagudem, Khammam, Telangana. Available 24/7.",
   path: "/contact",
 });
 
@@ -33,7 +33,7 @@ export default function Contact() {
       <PageHeader
         eyebrow="Get in touch"
         title="Contact Us"
-        sub="Call, WhatsApp or send the enquiry form below — we usually reply within minutes, day or night. For the fastest quote, WhatsApp us your pickup, drop and date."
+        sub="Call, WhatsApp or send the enquiry form below — we usually reply within minutes, day or night. For the fastest booking, WhatsApp us your pickup, drop and date."
       />
 
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16">
@@ -56,7 +56,7 @@ export default function Contact() {
               </a>
               <a
                 href={buildWhatsAppLink(
-                  "Hello Kishore Car Travels, I need a car. Please share the fare details.",
+                  "Hello Kishore Car Travels, I need a car. Please share the booking details.",
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -69,7 +69,7 @@ export default function Contact() {
                 <p className="mt-1 font-display text-lg font-bold text-brand">
                   {site.primaryPhone}
                 </p>
-                <p className="text-sm text-muted">Fastest for fare quotes</p>
+                <p className="text-sm text-muted">Fastest way to book</p>
               </a>
               <a
                 href={`mailto:${site.email}`}

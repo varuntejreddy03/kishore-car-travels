@@ -37,7 +37,7 @@ export default function NotFound() {
         <Button asChild size="lg" variant="outline">
           <a
             href={buildWhatsAppLink(
-              "Hello Kishore Car Travels, I need a car. Please share the fare details.",
+              "Hello Kishore Car Travels, I need a car. Please share the booking details.",
             )}
             target="_blank"
             rel="noopener noreferrer"

@@ -6,7 +6,7 @@ import { JsonLd, localBusinessJsonLd, makeMeta, PageHeader } from "./seo";
 export const meta = makeMeta({
   title: "About Us",
   description:
-    "Kishore Car Travels is a local, family-run taxi service in Khammam, Telangana — drivers who know every route, clean AC cars and honest fares for local, outstation, airport and temple trips.",
+    "Kishore Car Travels is a local, family-run taxi service in Khammam, Telangana — drivers who know every route, clean AC cars for local, outstation, airport and temple trips.",
   path: "/about",
 });
 
@@ -28,8 +28,8 @@ const VALUES = [
   },
   {
     icon: HeartHandshake,
-    title: "Honest fares",
-    text: "The fare is confirmed on WhatsApp before the trip, in writing. No haggling at 3 in the morning, no hidden charges at the end.",
+    title: "Clear and dependable",
+    text: "Your booking is confirmed on WhatsApp before the trip, in writing. No confusion at 3 in the morning, no last-minute surprises.",
   },
 ];
 
@@ -40,7 +40,7 @@ export default function About() {
       <PageHeader
         eyebrow="About us"
         title="A Khammam family business, built on good drives"
-        sub="Kishore Car Travels started with one car, one driver and a simple idea: people in Khammam should be able to hire a clean car, at a fair price, without any fuss."
+        sub="Kishore Car Travels started with one car, one driver and a simple idea: people in Khammam should be able to hire a clean car without any fuss."
       />
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
@@ -69,13 +69,13 @@ export default function About() {
               <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
                 We do not try to be the biggest travels in Telangana. We
                 try to be the one Khammam families call first — because the
-                car arrived on time, the fare was what was quoted, and the
+                car arrived on time, the booking was exactly as confirmed, and the
                 driver treated them like family.
               </p>
             </div>
             <div className="rounded-3xl bg-brand px-8 py-10 text-white shadow-lg">
               <p className="font-display text-2xl font-extrabold leading-snug">
-                &ldquo;Safe rides. Fair prices. Anytime.&rdquo;
+                &ldquo;Safe rides. Comfortable cars. Anytime.&rdquo;
               </p>
               <p className="mt-4 leading-relaxed text-white/85">
                 That is the promise on every trip — local, outstation,

@@ -38,7 +38,7 @@ export default function PrivacyPolicy() {
             </h2>
             <p className="mt-3">
               We use your details only to arrange your trip: to confirm the
-              car and fare, to share booking updates with you, and to
+              car and trip, to share booking updates with you, and to
               contact you if a plan changes. We do not sell your details to
               anyone, and we do not use them to send marketing messages
               unless you have asked us to.

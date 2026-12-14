@@ -10,10 +10,8 @@ import {
   CardTitle,
 } from "../ui/card";
 
-const inr = (n: number) => `\u20B9${n.toLocaleString("en-IN")}`;
-
 export function PackageCard({ pkg }: { pkg: TripPackage }) {
-  const message = `Hello Kishore Car Travels! I would like to enquire about the ${pkg.title} (${pkg.duration}). Please share the details and fare.`;
+  const message = `Hello Kishore Car Travels! I would like to enquire about the ${pkg.title} (${pkg.duration}). Please share the trip details.`;
 
   return (
     <Card className="group flex h-full flex-col overflow-hidden rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
@@ -53,11 +51,6 @@ export function PackageCard({ pkg }: { pkg: TripPackage }) {
             </li>
           ))}
         </ul>
-        <p className="mt-auto pt-1 text-lg font-bold text-brand">
-          {pkg.startingPrice
-            ? `Starting ${inr(pkg.startingPrice)}`
-            : "Get Quote"}
-        </p>
       </CardContent>
 
       <CardFooter>

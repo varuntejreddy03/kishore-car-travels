@@ -5,7 +5,7 @@ import { QuickEnquiry } from "./QuickEnquiry";
 const TRUST_CHIPS = [
   "Experienced Drivers",
   "Clean AC Cars",
-  "No Hidden Charges",
+  "Doorstep Pickup",
   "On-time Pickup",
 ];
 
@@ -37,7 +37,7 @@ export function Hero() {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <h1 className="font-display text-4xl font-extrabold leading-[1.08] text-white sm:text-5xl lg:text-6xl">
-            Safe Rides. Fair Prices. Anytime.
+            Safe Rides. Comfortable Cars. Anytime.
           </h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85">
             Trusted car travels from Khammam — local, outstation, airport

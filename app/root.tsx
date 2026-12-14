@@ -23,7 +23,7 @@ export const meta: MetaFunction = () => [
   {
     name: "description",
     content:
-      "Trusted car travels from Khammam — local taxi, outstation trips, airport pickup & drop and temple tours. Safe rides, fair prices, anytime. Call or WhatsApp to book.",
+      "Trusted car travels from Khammam — local taxi, outstation trips, airport pickup & drop and temple tours. Safe rides. Comfortable cars. Anytime. Call or WhatsApp to book.",
   },
   { name: "theme-color", content: "#0D3B95" },
   { property: "og:type", content: "website" },
@@ -34,7 +34,7 @@ export const meta: MetaFunction = () => [
   {
     property: "og:description",
     content:
-      "Trusted car travels from Khammam — local taxi, outstation trips, airport pickup & drop and temple tours. Safe rides, fair prices, anytime.",
+      "Trusted car travels from Khammam — local taxi, outstation trips, airport pickup & drop and temple tours. Safe rides. Comfortable cars. Anytime.",
   },
   { property: "og:image", content: "/og-image.png" },
   { name: "twitter:card", content: "summary_large_image" },

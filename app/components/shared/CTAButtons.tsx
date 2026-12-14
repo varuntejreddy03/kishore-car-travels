@@ -12,7 +12,7 @@ type CTAButtonsProps = {
 };
 
 const DEFAULT_MESSAGE =
-  "Hello Kishore Car Travels! I need a car. Please share the fare details.";
+  "Hello Kishore Car Travels! I need a car. Please share the booking details.";
 
 /** Side-by-side Call + WhatsApp buttons — the site's one clear next step. */
 export function CTAButtons({

@@ -1,5 +1,5 @@
 import {
-  BadgeIndianRupee,
+  BadgeCheck,
   Clock,
   HeartHandshake,
   MapPin,
@@ -30,9 +30,9 @@ const POINTS: WhyPoint[] = [
     text: "Cars are cleaned, serviced and checked before every trip, so you travel in a vehicle we'd happily put our own family in.",
   },
   {
-    icon: BadgeIndianRupee,
-    title: "Transparent fares",
-    text: "The fare you agree before the trip is the fare you pay. Tolls, parking and driver charges are explained upfront.",
+    icon: BadgeCheck,
+    title: "Clear booking details",
+    text: "Your car, pickup time and trip plan are confirmed in writing before you travel — no confusion on the day.",
   },
   {
     icon: Clock,
