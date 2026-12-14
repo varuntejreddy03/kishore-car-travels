@@ -94,7 +94,7 @@ export default function ServiceDetail() {
         <div className="absolute inset-0" aria-hidden="true">
           <img
             src={service.image}
-            alt=""
+            alt={service.imageAlt}
             width={1200}
             height={600}
             loading="lazy"
@@ -151,7 +151,7 @@ export default function ServiceDetail() {
             <div>
               <img
                 src={service.image}
-                alt={service.title}
+                alt={service.imageAlt}
                 width={800}
                 height={600}
                 loading="lazy"

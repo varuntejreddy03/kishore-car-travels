@@ -77,7 +77,7 @@ export default function PackageDetail() {
         <div className="absolute inset-0" aria-hidden="true">
           <img
             src={pkg.image}
-            alt=""
+            alt={pkg.imageAlt}
             width={1200}
             height={600}
             loading="lazy"

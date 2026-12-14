@@ -21,7 +21,7 @@ export function FleetCard({ vehicle }: { vehicle: Vehicle }) {
       <div className="relative aspect-[4/3] overflow-hidden bg-brand/5">
         <img
           src={vehicle.image}
-          alt={vehicle.name}
+          alt={vehicle.imageAlt}
           width={800}
           height={600}
           loading="lazy"

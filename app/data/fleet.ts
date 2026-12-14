@@ -2,6 +2,7 @@ export type Vehicle = {
   slug: string;
   name: string;
   image: string;
+  imageAlt: string;
   seats: string;
   bags: string;
   ac: boolean;
@@ -15,9 +16,9 @@ export const vehicles: Vehicle[] = [
   {
     slug: "sedan",
     name: "Sedan (Dzire / Etios)",
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Suzuki_Dzire_1.2_GLX_2022_%2853379552217%29.jpg/1280px-Suzuki_Dzire_1.2_GLX_2022_%2853379552217%29.jpg",
+    imageAlt: "Blue Suzuki Dzire compact sedan",
     seats: "4+1",
     bags: "2 large bags",
     ac: true,
@@ -34,9 +35,9 @@ export const vehicles: Vehicle[] = [
   {
     slug: "suv",
     name: "SUV (Ertiga)",
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/2019_Suzuki_Ertiga_GL%2C_West_Surabaya.jpg/1280px-2019_Suzuki_Ertiga_GL%2C_West_Surabaya.jpg",
+    imageAlt: "Silver Suzuki Ertiga seven-seater",
     seats: "6+1",
     bags: "3 large bags",
     ac: true,
@@ -53,9 +54,9 @@ export const vehicles: Vehicle[] = [
   {
     slug: "innova",
     name: "Innova / Innova Crysta",
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/2017_Toyota_Kijang_Innova_2.4_V_wagon_%28GUN142R%3B_01-12-2019%29%2C_South_Tangerang.jpg/1280px-2017_Toyota_Kijang_Innova_2.4_V_wagon_%28GUN142R%3B_01-12-2019%29%2C_South_Tangerang.jpg",
+    imageAlt: "White Toyota Innova class MPV",
     seats: "7+1",
     bags: "4 large bags",
     ac: true,
@@ -72,9 +73,9 @@ export const vehicles: Vehicle[] = [
   {
     slug: "tempo-traveller",
     name: "Tempo Traveller",
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Force_Traveller_Luxury.jpg/1280px-Force_Traveller_Luxury.jpg",
+    imageAlt: "White Force Traveller tempo van",
     seats: "12",
     bags: "12 bags",
     ac: true,

@@ -17,6 +17,7 @@ export type Service = {
   description: string;
   icon: LucideIcon;
   image: string;
+  imageAlt: string;
   included: string[];
   bestFor: string;
   faqs: { q: string; a: string }[];
@@ -30,9 +31,9 @@ export const services: Service[] = [
     description:
       "Need a car for a few hours in Khammam? Our local taxis cover hospital visits, shopping, school runs, functions and sightseeing around town. Choose a simple hourly package with a fixed kilometre allowance, and pay per km only if you go beyond it. A local driver who knows every lane in Khammam picks you up at your doorstep, on time.",
     icon: MapPin,
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=800&auto=format&fit=crop",
+      "https://images.pexels.com/photos/14178831/pexels-photo-14178831.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Yellow taxi driving through a city street",
     included: [
       "Doorstep pickup and drop anywhere in Khammam",
       "Hourly and half-day packages with km allowance",
@@ -63,9 +64,9 @@ export const services: Service[] = [
     description:
       "Planning a trip out of Khammam? We run one-way drops and round trips to Hyderabad, Vijayawada, Warangal, Tirupati, Srisailam and anywhere else in Telangana and Andhra Pradesh. The fare is quoted upfront on WhatsApp, the car is clean and well-maintained, and the driver stays with you for the whole trip. Round trips work out cheaper when you are coming back the same day or after a stay.",
     icon: Route,
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=800&auto=format&fit=crop",
+      "https://images.pexels.com/photos/15804640/pexels-photo-15804640.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "White SUV on a winding mountain highway",
     included: [
       "One-way drops and round trips",
       "Per-km billing with a daily minimum",
@@ -97,9 +98,9 @@ export const services: Service[] = [
     description:
       "Never miss a flight because of a late cab. Our airport service covers Hyderabad Rajiv Gandhi International Airport (RGIA) and Vijayawada Gannavaram Airport, at any hour of the day or night. We track your flight timing, reach your home early, and wait at the airport with your name board on arrival. Fixed fares are confirmed on WhatsApp before the trip, so there is no haggling at 3 in the morning.",
     icon: Plane,
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=800&auto=format&fit=crop",
+      "https://images.pexels.com/photos/2026324/pexels-photo-2026324.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Airport terminal and airplane at sunset",
     included: [
       "Hyderabad RGIA and Vijayawada airport transfers",
       "24/7 service, including early-morning and late-night flights",
@@ -130,9 +131,9 @@ export const services: Service[] = [
     description:
       "Khammam is close to some of the most loved temples in Telangana — Bhadrachalam, Yadagirigutta, Srisailam and Tirupati. Our pilgrimage trips are planned around darshan timings, with patient drivers who know the temple towns, the parking areas and the best halts on the way. Travel with your family in a clean car, take your time at each temple, and leave the driving to us.",
     icon: Landmark,
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1561361058-c24cecae35ca?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Yadadri_Temple_on_the_hilltop.jpg/1280px-Yadadri_Temple_on_the_hilltop.jpg",
+    imageAlt: "Yadadri temple in Telangana illuminated at dusk",
     included: [
       "Trips to Bhadrachalam, Yadagirigutta, Srisailam and Tirupati",
       "Drivers who know temple-town routes and parking",
@@ -163,9 +164,9 @@ export const services: Service[] = [
     description:
       "Make the big day smooth with cars that arrive on time and look the part. We provide decorated cars for the bride and groom, guest pickup and drop, and full-day cars for the family through the wedding. Multiple cars can be booked together, and one coordinator from our side keeps the schedule on track so nobody is left waiting.",
     icon: Heart,
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=800&auto=format&fit=crop",
+      "https://images.pexels.com/photos/27950917/pexels-photo-27950917.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "White wedding car decorated with flowers",
     included: [
       "Decorated cars for the bride and groom",
       "Guest pickup and drop across venues",
@@ -196,9 +197,9 @@ export const services: Service[] = [
     description:
       "Offices, schools and businesses in Khammam trust us for daily employee pickups, client visits and outstation business travel. We offer monthly billing, fixed routes and timings, and a single point of contact for all your bookings. Clean cars, punctual drivers and a proper bill at the end of the month — travel taken care of, without chasing cabs every day.",
     icon: Briefcase,
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=800&auto=format&fit=crop",
+      "https://images.pexels.com/photos/8425386/pexels-photo-8425386.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Businessman stepping out of a premium sedan at an office",
     included: [
       "Daily employee pickup and drop routes",
       "Monthly billing with a proper invoice",
@@ -229,9 +230,9 @@ export const services: Service[] = [
     description:
       "Travelling with a big family or a group of friends? Our 12-seater Tempo Traveller keeps everyone together in one comfortable vehicle, with room for luggage and space to stretch on long drives. It is the right choice for temple tours, picnics, weddings and outstation trips where a car is simply too small.",
     icon: Users,
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Force_Traveller%2C_Leh-Manali_Highway.jpg/1280px-Force_Traveller%2C_Leh-Manali_Highway.jpg",
+    imageAlt: "White Force Traveller tempo van on a highway",
     included: [
       "12 comfortable seats with luggage space",
       "Air-conditioned coach",
@@ -262,9 +263,9 @@ export const services: Service[] = [
     description:
       "Already have a car but need a driver? Our experienced drivers can drive your car for a few hours or a full day — for outstation trips, functions, or simply when you do not feel like driving. The driver is punctual, knows the routes around Khammam and beyond, and treats your car with care.",
     icon: Clock,
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=800&auto=format&fit=crop",
+      "https://images.pexels.com/photos/35865314/pexels-photo-35865314.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Driver at the steering wheel seen from the rear seat",
     included: [
       "Experienced, verified drivers",
       "Hourly, half-day and full-day hire",

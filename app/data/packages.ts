@@ -4,6 +4,7 @@ export type TripPackage = {
   duration: string;
   highlights: string[];
   image: string;
+  imageAlt: string;
   startingPrice?: number;
   itinerary: { day: string; title: string; detail: string }[];
   inclusions: string[];
@@ -21,9 +22,9 @@ export const packages: TripPackage[] = [
       "Optional visit to Parnasala",
       "Comfortable same-day return to Khammam",
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1561361058-c24cecae35ca?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Sri_sita_rama_temple_bhadrachalam_goupuram_view.jpg/1280px-Sri_sita_rama_temple_bhadrachalam_goupuram_view.jpg",
+    imageAlt: "Golden gopuram of Sri Sita Ramachandra Swamy Temple, Bhadrachalam",
     // TODO: verify with client — starting price is a placeholder.
     startingPrice: 2800,
     itinerary: [
@@ -70,9 +71,9 @@ export const packages: TripPackage[] = [
       "Overnight stay near the river",
       "A memorable family boat journey",
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Papikondalu_03.jpg/1280px-Papikondalu_03.jpg",
+    imageAlt: "Sunset over Papikondalu hills across the Godavari river",
     // TODO: verify with client — starting price is a placeholder.
     startingPrice: 6500,
     itinerary: [
@@ -119,9 +120,9 @@ export const packages: TripPackage[] = [
       "Easy drive from Khammam via Kothagudem",
       "A relaxed family picnic outing",
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Kinnarsani_Dam_08.JPG/1280px-Kinnarsani_Dam_08.JPG",
+    imageAlt: "Kinnerasani Dam spillway releasing water",
     // TODO: verify with client — starting price is a placeholder.
     startingPrice: 2200,
     itinerary: [
@@ -168,9 +169,9 @@ export const packages: TripPackage[] = [
       "Comfortable same-day trip from Khammam",
       "City sightseeing on request",
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/KANAKADURGA_TEMPLE_VIJAYAWADA_AP_-_panoramio.jpg/1280px-KANAKADURGA_TEMPLE_VIJAYAWADA_AP_-_panoramio.jpg",
+    imageAlt: "Gopuram of Kanaka Durga Temple, Vijayawada",
     // TODO: verify with client — starting price is a placeholder.
     startingPrice: 2500,
     itinerary: [
@@ -217,9 +218,9 @@ export const packages: TripPackage[] = [
       "Comfortable multi-day trip with stays",
       "Innova and Tempo Traveller for large families",
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg",
+    imageAlt: "Tirumala Venkateswara Temple with green hills behind",
     // TODO: verify with client — starting price is a placeholder.
     startingPrice: 9500,
     itinerary: [
@@ -266,9 +267,9 @@ export const packages: TripPackage[] = [
       "Srisailam Dam and reservoir views",
       "A peaceful hill-temple getaway",
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Srisailam_Entrance_Gopuram.jpg/1280px-Srisailam_Entrance_Gopuram.jpg",
+    imageAlt: "Entrance gopuram of Srisailam Mallikarjuna Temple",
     // TODO: verify with client — starting price is a placeholder.
     startingPrice: 8500,
     itinerary: [
@@ -315,9 +316,9 @@ export const packages: TripPackage[] = [
       "Easy same-day trip from Khammam",
       "Good for family temple visits",
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1514222134-b57cbb8ce073?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Yadadri_Temple_on_the_hilltop.jpg/1280px-Yadadri_Temple_on_the_hilltop.jpg",
+    imageAlt: "Yadadri Lakshmi Narasimha Temple illuminated at twilight",
     // TODO: verify with client — starting price is a placeholder.
     startingPrice: 3200,
     itinerary: [

@@ -9,6 +9,7 @@ export type RouteItem = {
   stops: { name: string; note: string }[];
   fares: { vehicle: string; fare?: number }[];
   image: string;
+  imageAlt: string;
   faqs: { q: string; a: string }[];
 };
 
@@ -40,9 +41,9 @@ export const routes: RouteItem[] = [
       { vehicle: "Innova", fare: 4500 },
       { vehicle: "Tempo Traveller", fare: 6500 },
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Iconic_Charminar_in_Hyderabad%2C_India.jpg/1280px-Iconic_Charminar_in_Hyderabad%2C_India.jpg",
+    imageAlt: "Charminar in Hyderabad with crowds in front",
     faqs: [
       {
         q: "What is the fare for Khammam to Hyderabad?",
@@ -84,9 +85,9 @@ export const routes: RouteItem[] = [
       { vehicle: "Innova", fare: 5000 },
       { vehicle: "Tempo Traveller", fare: 7000 },
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/RGIA_26112021_2.jpg/1280px-RGIA_26112021_2.jpg",
+    imageAlt: "Rajiv Gandhi International Airport terminal, Hyderabad",
     faqs: [
       {
         q: "How early should I leave for an early-morning flight?",
@@ -129,9 +130,9 @@ export const routes: RouteItem[] = [
       { vehicle: "Innova", fare: 2800 },
       { vehicle: "Tempo Traveller", fare: 4200 },
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Indrakeeladri_and_Prakasam_Barrage_from_Tadepalli_%2802%29.jpg/1280px-Indrakeeladri_and_Prakasam_Barrage_from_Tadepalli_%2802%29.jpg",
+    imageAlt: "Prakasam Barrage across the Krishna river at Vijayawada",
     faqs: [
       {
         q: "Can we do Vijayawada and return the same day?",
@@ -174,9 +175,9 @@ export const routes: RouteItem[] = [
       { vehicle: "Innova", fare: 3200 },
       { vehicle: "Tempo Traveller", fare: 4800 },
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1514222134-b57cbb8ce073?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/A_view_of_Sree_Seetha_Ramachandraswamy_temple_from_a_nearby_hotel.jpg/1280px-A_view_of_Sree_Seetha_Ramachandraswamy_temple_from_a_nearby_hotel.jpg",
+    imageAlt: "Sri Seetha Ramachandraswamy Temple at Bhadrachalam",
     faqs: [
       {
         q: "Can we visit Bhadrachalam and return the same day?",
@@ -219,9 +220,9 @@ export const routes: RouteItem[] = [
       { vehicle: "Innova", fare: 3000 },
       { vehicle: "Tempo Traveller", fare: 4500 },
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Ornate_Panels_of_Lions_and_Elephants_Warangal_Fort.jpg/1280px-Ornate_Panels_of_Lions_and_Elephants_Warangal_Fort.jpg",
+    imageAlt: "Carved stone panels at Warangal Fort",
     faqs: [
       {
         q: "Can we cover Warangal's main sights in one day?",
@@ -263,9 +264,9 @@ export const routes: RouteItem[] = [
       { vehicle: "Innova", fare: 2400 },
       { vehicle: "Tempo Traveller", fare: 3600 },
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1530789253388-582c481c54b0?q=80&w=800&auto=format&fit=crop",
+      "https://images.pexels.com/photos/33029445/pexels-photo-33029445/free-photo-of-scenic-aerial-view-of-a-busy-highway.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Aerial view of a multi-lane highway through green countryside",
     faqs: [
       {
         q: "How long does Khammam to Suryapet take?",
@@ -307,9 +308,9 @@ export const routes: RouteItem[] = [
       { vehicle: "Innova", fare: 2000 },
       { vehicle: "Tempo Traveller", fare: 3000 },
     ],
-    // TODO: replace with client photos
     image:
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=800&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Dummugudem_Barrage_on_Godavari_Khammam_District.jpg/1280px-Dummugudem_Barrage_on_Godavari_Khammam_District.jpg",
+    imageAlt: "Barrage on the Godavari river in the Kothagudem region",
     faqs: [
       {
         q: "How long does Khammam to Kothagudem take?",

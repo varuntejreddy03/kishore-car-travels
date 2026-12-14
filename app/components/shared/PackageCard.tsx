@@ -20,7 +20,7 @@ export function PackageCard({ pkg }: { pkg: TripPackage }) {
       <div className="relative aspect-[16/10] overflow-hidden bg-brand/5">
         <img
           src={pkg.image}
-          alt={pkg.title}
+          alt={pkg.imageAlt}
           width={800}
           height={500}
           loading="lazy"

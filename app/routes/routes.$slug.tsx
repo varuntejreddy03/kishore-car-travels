@@ -90,7 +90,7 @@ export default function RouteDetail() {
         <div className="absolute inset-0" aria-hidden="true">
           <img
             src={route.image}
-            alt=""
+            alt={route.imageAlt}
             width={1200}
             height={600}
             loading="lazy"

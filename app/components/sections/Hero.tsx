@@ -1,7 +1,5 @@
 import { CheckCircle2 } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
-import { packages } from "../../data/packages";
-import { routes } from "../../data/routes";
 import { QuickEnquiry } from "./QuickEnquiry";
 
 const TRUST_CHIPS = [
@@ -13,9 +11,8 @@ const TRUST_CHIPS = [
 
 export function Hero() {
   const reduce = useReducedMotion() ?? false;
-  // Wide highway imagery comes from the route/package data (verified
-  // Unsplash placeholders) — the first route image is the hero.
-  const heroImage = routes[0]?.image || packages[0]?.image || "";
+  const heroImage =
+    "https://images.pexels.com/photos/29380874/pexels-photo-29380874.jpeg?auto=compress&cs=tinysrgb&w=1920";
 
   return (
     <section className="relative overflow-hidden bg-brand-deep">
@@ -23,7 +20,7 @@ export function Hero() {
         {heroImage ? (
           <img
             src={heroImage}
-            alt=""
+            alt="SUV driving on a rural road at dusk"
             width={1920}
             height={1080}
             fetchPriority="high"
